@@ -1,6 +1,6 @@
 {
   "taller": 5,
-  "fecha_utc": "2026-12-06T22:23:30.514021+00:00",
+  "fecha_utc": "2026-12-06T22:25:50.781474+00:00",
   "estado": "Proyecto organizado; pendientes individuales, Drive, chat exportado y entrega según pendientes_entrega.md.",
   "exportacion_chat_incluida": false,
   "criterio": "Todos los archivos de esta lista; el manifiesto no incluye su propia huella.",
@@ -27,13 +27,13 @@
     },
     {
       "ruta": "README.md",
-      "bytes": 19913,
-      "sha256": "0c11f79ab96e45a09ecd5d3ae5e15e7d68e0b2f6d6c3bd547890f958811c0572"
+      "bytes": 20377,
+      "sha256": "0b8e6ecced14ed06ec35cc00eeb89d7f110645a30a1fadd0e7181fd7b8aeb435"
     },
     {
       "ruta": "Taller_5.ipynb",
-      "bytes": 811268,
-      "sha256": "f66862b391d8e94f8a96d52d378c83bb6b728469ff145a984c604b8c3b282a12"
+      "bytes": 811690,
+      "sha256": "4faaf277fa059001e44cbcb9715400078f5ee40417f1838f8193e8be8e14f924"
     },
     {
       "ruta": "U4_sales_forecasting_train.csv",
@@ -97,13 +97,18 @@
     },
     {
       "ruta": "_revision/preparar_entrega_final.py",
-      "bytes": 19301,
-      "sha256": "d49272f5aefaa698fb559610a4663369073dbf8622b8ca3be301ed6ab1cf037f"
+      "bytes": 19331,
+      "sha256": "fd62ae07c9845f68570bbc10a23f2b0cb5f9540aeb393c301fd8f8d5ff1ba8ff"
     },
     {
       "ruta": "_revision/preparar_notebook_fase4.py",
       "bytes": 17709,
       "sha256": "88bcada5edda924196126c47eb156fa657f34b2d0b631b829ce0365124f31972"
+    },
+    {
+      "ruta": "_revision/publicacion_github_taller5.json",
+      "bytes": 670,
+      "sha256": "779486754a4b5805a17ee32c1edf0a7d417384b2ce9b25fb411b769b01a7638d"
     },
     {
       "ruta": "_revision/registrar_practica_pregunta2.py",
@@ -177,8 +182,8 @@
     },
     {
       "ruta": "bitacora.md",
-      "bytes": 45122,
-      "sha256": "0bc5409af6cb848dde450eb1673657ef803e10cf6f1f2aa99b1e8838a56911f9"
+      "bytes": 45957,
+      "sha256": "c1c01c91996b2b1b933824d4291339253a8976a08e83997f1845025ed4448c1c"
     },
     {
       "ruta": "evidencias/01_plan_fase2_inicio.png",
@@ -212,8 +217,8 @@
     },
     {
       "ruta": "pendientes_entrega.md",
-      "bytes": 4279,
-      "sha256": "885fd4b94e3420c1f3bcff4b900261f272d3286742c448297e2fdb0a21b9a500"
+      "bytes": 4293,
+      "sha256": "a0de47ea16599e02e749f072398f2a7f043c6bedbe7a251f55b4985ad8ef43c0"
     },
     {
       "ruta": "plan_fase_0.md",
@@ -252,8 +257,8 @@
     },
     {
       "ruta": "registro_chat.md",
-      "bytes": 73697,
-      "sha256": "6a9209a6eb0a652556329b4b93d4fa776f745031d15e61e3ba63f714d0c16a75"
+      "bytes": 75439,
+      "sha256": "7233b0c5dcc4368bf6ec1d397355824ca4380dddf5af784a585341ccebcc0c04"
     },
     {
       "ruta": "requirements.txt",

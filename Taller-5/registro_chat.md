@@ -486,8 +486,13 @@ En cada intercambio se indicarán solicitud, modelo, tiempo disponible, decision
 - **Repositorio:** copia actual descargada con Git; se integra Taller-5/ y documentación en el README principal sin cambiar los archivos o requisitos del Taller 6. GitHub no se presenta como sustituto del enlace de Drive requerido.
 - **Notebook:** enlace al repositorio y su carpeta Taller-5 añadido; 118 celdas, 45 de código, dos gráficos y tres capturas embebidos. Código y salidas originales conservados; reflexión validada intacta.
 - **Comprobación de traslado:** ejecución de las 45 celdas desde una copia aislada en proceso Python nuevo; sin errores, métricas y arrays idénticos, ambos PNG idénticos y tres capturas preservadas. No se acredita interfaz Jupyter ni autenticación Colab.
-- **Estado de publicación en esta primera marca:** cambio preparado y revisado; publicación remota pendiente de realizar y verificar.
+- **Estado de publicación en la primera marca:** cambio preparado y revisado; la publicación remota se completó y verificó posteriormente, como se detalla a continuación.
 - **Pendientes preservados:** respuestas individuales sin IA, subida y enlace de Drive, sustentación según su estado, exportación real final del chat y entrega en Moodle. No se ha generado la exportación ni publicado en Drive.
+- **Cierre de medición del trabajo principal:** 2026-12-06 17:25:12, America/Bogota; 7 minutos y 6 segundos desde la primera marca. Incluye preparación, comprobación de la copia, publicación y verificación pública. Excluye esta actualización final, la sincronización documental y su publicación posterior; no equivale a tiempo exclusivo de cómputo.
+- **Publicación realizada:** Taller-5/ y README principal publicados en main; primer commit de material a2a97c2e956950bd94fba0921aa7e80d7902746a. Repositorio público verificado mediante API sin autenticación; blobs del Taller 5 y README contrastados. Taller 6, .streamlit y requisitos de raíz conservados por comparación de sus objetos de Git.
+- **Incidencias resueltas:** la conexión ordinaria usaba un proxy local no disponible; las operaciones de red autorizadas completaron consulta, clonación y publicación. Se corrigió la decodificación UTF-8 de rutas con tildes en el verificador. No quedó una acción rechazada por revisión automática. Los espacios de Markdown y finales CRLF del material original se conservaron; el código auxiliar fue validado por análisis sintáctico.
+- **Estado final de esta intervención:** carpeta organizada y ZIP para Drive preparados, manifiestos de contenido, repositorio publicado y enlace dentro del notebook. Se sincroniza la documentación del cierre con ambas copias. Exportación real del chat reservada como último paso, sin generarla todavía.
+
 - **Preguntas nuevas:** ninguna; la organización y la publicación en GitHub fueron autorizadas en la solicitud.
 
 ## Estado del proyecto
@@ -496,11 +501,12 @@ En cada intercambio se indicarán solicitud, modelo, tiempo disponible, decision
 |---|---|
 | Comprensión de instrucciones y entregables | Explicada en el chat |
 | Cambio de informe PDF a notebook | Autorización comunicada por el estudiante |
-| Registro de conversación | Iniciado |
+| Registro de conversación | Actualizado; exportación íntegra reservada como último paso |
 | Plan de Fase 0 | Aprobado expresamente por el estudiante |
 | Notebook del informe | Fases 0–5 cerradas en el chat; pendientes de entrega separados; 118 celdas, 45 de código, dos gráficos y tres capturas embebidos |
 | Acceso local | Ejecutado desde las dos ubicaciones locales admitidas |
-| Acceso Colab/Drive | Preparado, autenticación no probada |
+| Acceso Colab/Drive | Alternativa preparada; carpeta y ZIP locales organizados; subida y enlace de Drive pendientes |
+| Repositorio GitHub | Taller-5 publicado en main, README actualizado, enlace en notebook y acceso público verificado |
 | Evidencias y reproducibilidad | Salidas, trayectorias, resúmenes, SQL y verificaciones disponibles; bitácora resumida y tres capturas reales incorporadas; exportación final del chat pendiente |
 | Tratamiento de nulos | Conservarlos; decisión ratificada al cerrar Fase 0 |
 | MarkDown1–5 | Mantener valores, signos, ceros y nulos tal como están |

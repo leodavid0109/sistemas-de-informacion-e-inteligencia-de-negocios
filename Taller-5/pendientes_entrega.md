@@ -28,4 +28,4 @@ No se publicaron archivos, cambiaron permisos ni realizó una entrega desde este
 
 ## Carpeta organizada y repositorio
 
-La preparación local se encuentra en `entrega/Taller_5/` y `entrega/Taller_5_proyecto.zip`. El manifiesto y `CONTENIDO_ENTREGA.md` describen qué se distribuye. El notebook enlaza el [repositorio del Taller 5](https://github.com/leodavid0109/sistemas-de-informacion-e-inteligencia-de-negocios/tree/main/Taller-5). La publicación de GitHub se verificará por separado; no se presenta como prueba de acceso a Drive. La exportación del chat sigue siendo el último paso de preparación.
+La preparación local se encuentra en `entrega/Taller_5/` y `entrega/Taller_5_proyecto.zip`. El manifiesto y `CONTENIDO_ENTREGA.md` describen qué se distribuye. El notebook enlaza el [repositorio del Taller 5](https://github.com/leodavid0109/sistemas-de-informacion-e-inteligencia-de-negocios/tree/main/Taller-5). GitHub ya está publicado en main y se verificó sin autenticación; no se presenta como prueba de acceso a Drive. La exportación del chat sigue siendo el último paso de preparación.

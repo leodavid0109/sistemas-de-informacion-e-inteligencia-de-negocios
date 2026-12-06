@@ -167,3 +167,7 @@ En la copia distribuida no se incluyen bibliotecas instaladas, cachés, entornos
 ## Comprobación de la carpeta organizada
 
 Se ejecutaron las 45 celdas de código desde una copia aislada de esta estructura, en un proceso Python nuevo. No hubo errores; se reprodujeron exactamente las métricas, arrays de simulación y los dos PNG, conservando los tres adjuntos de capturas. La prueba utilizó las bibliotecas ya preparadas del entorno; para ejecutar en otro equipo se instalan los requisitos. El detalle está en `_revision/resultado_revision_carpeta_entrega.json`. La prueba no acredita una interfaz Jupyter o autenticación Colab.
+
+## Estado de publicación en GitHub
+
+El Taller 5 está publicado en `main`, con acceso público verificado sin autenticación. Se contrastaron los archivos mediante sus identificadores de contenido de Git; el Taller 6 y su configuración se conservaron. La referencia de la primera revisión está en `_revision/publicacion_github_taller5.json`. La carpeta organizada para Drive está preparada localmente, pero aún no se ha subido ni incorporado su enlace.

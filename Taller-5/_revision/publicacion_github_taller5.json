@@ -1,0 +1,13 @@
+{
+  "estado": "Publicado y verificado sin autenticación",
+  "privado": false,
+  "repositorio": "https://github.com/leodavid0109/sistemas-de-informacion-e-inteligencia-de-negocios",
+  "rama": "main",
+  "commit_verificado": "a2a97c2e956950bd94fba0921aa7e80d7902746a",
+  "archivos_taller5": 88,
+  "blobs_contrastados": 89,
+  "taller6_y_su_configuracion_sin_cambios": true,
+  "exportacion_chat": "Pendiente, reservada para el último paso.",
+  "drive": "Carpeta y ZIP locales preparados; subida y enlace no realizados.",
+  "alcance_revision": "Primera publicación del material del taller. La actualización posterior solo registra estado y documentación."
+}

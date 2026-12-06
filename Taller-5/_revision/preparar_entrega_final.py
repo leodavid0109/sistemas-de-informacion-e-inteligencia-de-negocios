@@ -69,7 +69,8 @@ def actualizar_documentos():
                 '- Diapositivas suministradas: [Módulo 5](referencias/Modulo5_SistemasInformacion_v3.pdf),',
             )
             cell['source'] = source.splitlines(keepends=True)
-    nb['metadata']['taller5']['repositorio'] = {'url': URL_REPO, 'taller': URL_TALLER, 'carpeta': 'Taller-5'}
+    nb['metadata']['taller5'].setdefault('repositorio', {}).update(
+        {'url': URL_REPO, 'taller': URL_TALLER, 'carpeta': 'Taller-5'})
     assert previous_code == json.dumps([c for c in nb['cells'] if c['cell_type'] == 'code'], sort_keys=True)
     write(path, json.dumps(nb, ensure_ascii=False, indent=1) + '\n')
 

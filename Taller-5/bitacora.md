@@ -414,3 +414,9 @@ El estudiante autorizó organizar la carpeta final para Drive y publicar todo el
 La selección incorpora notebook, CSV, SQLite, apoyo original, instrucciones, diapositivas de Módulo 5, salidas, gráficos, evidencias, planes, bitácora, registro, requisitos y fuentes auxiliares con sus resultados. Se excluyen bibliotecas, entornos, cachés, archivos temporales e historial Git. Se prepara `entrega/Taller_5/` y ZIP con manifiesto SHA-256; cada archivo de las copias y del ZIP se contrastó con la fuente.
 
 Se ejecutó una copia aislada de la estructura: 45 celdas de código, sin errores, métricas y arrays idénticos, gráficos idénticos, tres capturas preservadas. Fue una ejecución secuencial Python con bibliotecas del entorno, no una interfaz Jupyter. Los archivos de trabajo originales no se ejecutaron ni modificaron durante esa comprobación. La publicación remota se verificará después de preparar el cambio.
+
+### Publicación de GitHub verificada
+
+Se publicó el material en `main` mediante Git, con el primer commit a2a97c2e956950bd94fba0921aa7e80d7902746a. La API pública de GitHub confirmó que el repositorio es público y que los identificadores de contenido de todos los archivos del Taller 5 y el README principal coinciden con la revisión publicada. Los árboles de Taller 6 y .streamlit, y los requisitos de raíz, permanecieron idénticos al estado previo. La verificación corrigió la lectura UTF-8 de nombres con tildes, sin cambiar esos archivos. La actualización documental posterior registra este estado y se sincroniza con Drive, ZIP y GitHub.
+
+La subida a Drive, su enlace, las respuestas individuales, la exportación íntegra del chat y la entrega en Moodle siguen pendientes. No se exportó el chat en este paso.
