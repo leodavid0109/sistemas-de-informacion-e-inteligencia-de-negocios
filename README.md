@@ -5,6 +5,15 @@ Taller 6: tableros de control y storytelling con datos de transición energétic
 
 ## Taller 6
 
+**Entrega final:** [Vivas_Dallos_Leonard_David_Taller_6.ipynb](Taller-6/entrega/Vivas_Dallos_Leonard_David_Taller_6.ipynb).
+Se entrega el archivo `.ipynb`. Incluye las salidas guardadas y la fuente
+original comprimida para reproducir el análisis sin adjuntar el CSV.
+
+**Tablero publicado:** [Transición energética · Taller 6](https://taller6-transicion-energetica.streamlit.app/).
+
+El [estado de la entrega y las instrucciones del cuaderno](Taller-6/README.md)
+distingue la versión final del cuaderno de trabajo con el material de práctica oral.
+
 El tablero compara el consumo de energía primaria de 2024 entre las 79 entidades
 con las tres métricas completas y muestra la generación solar y eólica de
 Dinamarca, Lituania y Finlandia durante 2014–2024. El veredicto recomienda
@@ -16,6 +25,10 @@ Los segmentos de consumo se estiman a partir del total y su participación.
 
 ## Estructura
 
+- `Taller-6/entrega/`: archivo final para subir a la plataforma de la materia.
+- `Taller-6/Unidad_6.ipynb`: cuaderno de trabajo completo, con el pitch de práctica.
+- `Taller-6/estado_entrega.json`: huellas de los archivos y alcance de la revisión.
+- `Taller-6/requirements.txt`: dependencias para ejecutar el cuaderno.
 - `Taller-6/streamlit/app.py`: aplicación de Streamlit.
 - `Taller-6/streamlit/datos/`: dos figuras de Plotly y tres tablas de la Fase 1,
   junto con el manifiesto de integridad y el veredicto.
@@ -47,5 +60,5 @@ La URL del despliegue puede mostrarse dentro de Colab con el parámetro
 `?embed=true`. El tablero queda independiente del entorno temporal de Colab.
 Su disponibilidad sigue las condiciones de Streamlit Community Cloud.
 
-Este repositorio contiene los archivos necesarios de la aplicación académica.
+Este repositorio contiene el cuaderno y los archivos de la aplicación académica.
 Los demás trabajos se incorporarán en carpetas separadas cuando se solicite.

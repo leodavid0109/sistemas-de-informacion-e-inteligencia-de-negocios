@@ -1,0 +1,67 @@
+{
+  "fecha_publicacion": "2026-12-06",
+  "formato_entrega": "ipynb",
+  "tablero_publicado": "https://taller6-transicion-energetica.streamlit.app/",
+  "archivos": {
+    "cuaderno_trabajo": {
+      "ruta": "Taller-6/Unidad_6.ipynb",
+      "bytes": 14411182,
+      "sha256": "96cbd81f5f1928a629d2be8dafdf3de64d542e4df3142947f55af421b0796662",
+      "celdas": 72,
+      "celdas_codigo_ejecutadas": 32,
+      "errores": 0
+    },
+    "entrega_final": {
+      "ruta": "Taller-6/entrega/Vivas_Dallos_Leonard_David_Taller_6.ipynb",
+      "bytes": 14364581,
+      "sha256": "1a7f68e65ae45f6dd23c825fc5a2f66a3673009550bca5740efec5daa2817ec6",
+      "celdas": 70,
+      "celdas_codigo_ejecutadas": 32,
+      "errores": 0
+    }
+  },
+  "diferencia_entre_versiones": {
+    "celdas_markdown_retiradas_en_entrega": [
+      "t6-f3-002",
+      "t6-f3-003"
+    ],
+    "codigo_y_salidas_identicos": true,
+    "edicion_final_local_conservada": true
+  },
+  "verificacion_previa": {
+    "celdas_ejecutadas": 32,
+    "csv_externo_al_iniciar": false,
+    "csv_restaurado_identico": true,
+    "errores": 0,
+    "figuras_interactivas": 2,
+    "finalizado_utc": "2026-12-06T21:05:33.090712+00:00",
+    "iframe_publico_guardado": true,
+    "kernel": "Jupyter real mediante nbclient",
+    "python": "3.12.16",
+    "segundos": 9.296,
+    "servidor_local_iniciado": false,
+    "sha256_csv": "62e17d3b0c1395ceab7b68873e3b066358cedf2956da1116bb9ddb16ad6fca34",
+    "contraste_independiente_cumplido": 33,
+    "contraste_independiente_total": 33,
+    "valores_historicos_contrastados": 137280,
+    "segmentos_contrastados": 30,
+    "puntos_historicos_contrastados": 66,
+    "respaldo_visual_png": 2,
+    "guia_principal": "Actividad Práctica Módulo 6 - Dashboards Interactivos y el Veredicto Final.pdf",
+    "rubrica": {
+      "data_prep_plotly": 20,
+      "seguridad": 20,
+      "storytelling_oral": 32,
+      "metacognicion_presentacion": 8,
+      "autoevaluacion_coevaluacion_trabajo": 10,
+      "coevaluacion_oral": 10
+    },
+    "acciones_personales_sin_confirmacion": [
+      "Revisión personal de la reflexión",
+      "Ensayo y sustentación oral",
+      "Formulario de autoevaluación y coevaluación"
+    ],
+    "nota_asignada": null
+  },
+  "alcance_actual": "Copias idénticas a los archivos locales; todas las celdas conservadas coinciden exactamente con el cuaderno de trabajo verificado. No se repitió la ejecución: solo se retiraron dos celdas Markdown en la entrega."
+}
