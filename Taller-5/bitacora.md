@@ -420,3 +420,11 @@ Se ejecutó una copia aislada de la estructura: 45 celdas de código, sin errore
 Se publicó el material en `main` mediante Git, con el primer commit a2a97c2e956950bd94fba0921aa7e80d7902746a. La API pública de GitHub confirmó que el repositorio es público y que los identificadores de contenido de todos los archivos del Taller 5 y el README principal coinciden con la revisión publicada. Los árboles de Taller 6 y .streamlit, y los requisitos de raíz, permanecieron idénticos al estado previo. La verificación corrigió la lectura UTF-8 de nombres con tildes, sin cambiar esos archivos. La actualización documental posterior registra este estado y se sincroniza con Drive, ZIP y GitHub.
 
 La subida a Drive, su enlace, las respuestas individuales, la exportación íntegra del chat y la entrega en Moodle siguen pendientes. No se exportó el chat en este paso.
+
+## Enlace de Drive y validación del ámbito organizacional
+
+El estudiante informó la subida y aportó https://drive.google.com/drive/folders/1rslViVXFeobgo2o7LFGjIR3rsXADOlUe?usp=sharing. Inicialmente describió el acceso como disponible para cualquiera con el vínculo. La consulta externa sin cookies redirigió al inicio de sesión y el navegador mostró que la organización propietaria restringía el acceso. No se cambiaron permisos ni se intentó eludir esa restricción.
+
+Después aclaró: «El acceso es para las personas de la organizacion, por lo que ya internamente lo valide, asumelo como funcional». Se adopta su validación interna y se registra el enlace como funcional para personas de la organización, distinguiéndolo de un enlace público externo. La subida y validación pertenecen al estudiante, no a una comprobación de contenido realizada por el asistente.
+
+Se incorporó el enlace al notebook y README del taller y del repositorio, se actualizaron pendientes y se regeneraron las copias locales y el ZIP. Los cambios no se suben automáticamente a Drive. La exportación del chat sigue reservada para el último paso. Código, salidas, datos y reflexión validados se conservaron.

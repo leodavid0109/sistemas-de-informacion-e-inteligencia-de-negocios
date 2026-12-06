@@ -9,7 +9,7 @@ con datos de transición energética.
 **Informe reproducible:** [Taller_5.ipynb](Taller-5/Taller_5.ipynb). El estudiante comunicó
 autorización para entregar este notebook en reemplazo del PDF del informe.
 Las Fases 0–5 de preparación están cerradas; las respuestas individuales,
-el enlace de Drive, la exportación final del chat y la entrega mantienen su estado
+la exportación final del chat y la entrega mantienen su estado
 en [pendientes_entrega.md](Taller-5/pendientes_entrega.md).
 
 El taller construye un modelo estrella real en SQLite: 182 fechas, 45 versiones
@@ -23,6 +23,9 @@ salidas y consultas SQL, trayectorias, los dos gráficos, tres capturas de aprob
 planes, bitácora, registro del chat y referencias del módulo. El notebook conserva
 sus resultados y las imágenes embebidas. No se distribuyen bibliotecas instaladas
 o cachés.
+
+**Carpeta del proyecto en Drive:** [abrir carpeta](https://drive.google.com/drive/folders/1rslViVXFeobgo2o7LFGjIR3rsXADOlUe?usp=sharing). Acceso para personas de
+la organización, validado internamente por el estudiante.
 
 **Instrucciones completas:** [README del Taller 5](Taller-5/README.md) y
 [contenido de entrega](Taller-5/CONTENIDO_ENTREGA.md).

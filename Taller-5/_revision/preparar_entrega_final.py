@@ -173,7 +173,8 @@ def preparar_fuentes():
         'Se excluyen entornos virtuales, bibliotecas descargadas, cachés de Matplotlib, archivos temporales, '
         'historial `.git`, otras materias y copias recursivas de la entrega. Los gráficos y las capturas se '
         'conservan dentro del notebook y como archivos separados.\n\n'
-        'Para Drive, subir la carpeta organizada y comprobar el enlace de lectura. Para GitHub, se conserva '
+        'Para Drive, conservar la carpeta organizada y el enlace de lectura informado en el notebook; '
+        'la validación y el alcance de acceso se registran según confirme el estudiante. Para GitHub, se conserva '
         'la estructura en `Taller-5/`. El ZIP facilita trasladar el proyecto; no reemplaza la revisión del '
         'notebook o las condiciones de la actividad. La exportación del chat será el último paso y requerirá '
         'actualizar los manifiestos y las copias.\n')
@@ -206,6 +207,9 @@ def sincronizar():
             'criterio': 'Todos los archivos de esta lista; el manifiesto no incluye su propia huella.',
             'archivos': [{'ruta': str(p.relative_to(BASE)).replace('\\', '/'), 'bytes': p.stat().st_size, 'sha256': sha(p)} for p in files],
         }
+        notebook_metadata = json.loads((BASE / 'Taller_5.ipynb').read_text(encoding='utf-8'))['metadata']['taller5']
+        if 'drive_compartido' in notebook_metadata:
+            manifest['drive_compartido'] = notebook_metadata['drive_compartido']
         write(target / 'MANIFIESTO_ENTREGA.json', json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
         actual = {str(p.relative_to(target)).replace('\\', '/') for p in target.rglob('*') if p.is_file()}
         assert actual == expected | {'MANIFIESTO_ENTREGA.json'}, (str(target), actual - expected)

@@ -1,6 +1,6 @@
 {
   "taller": 5,
-  "fecha_utc": "2026-12-06T22:25:50.781474+00:00",
+  "fecha_utc": "2026-12-06T22:31:49.752345+00:00",
   "estado": "Proyecto organizado; pendientes individuales, Drive, chat exportado y entrega según pendientes_entrega.md.",
   "exportacion_chat_incluida": false,
   "criterio": "Todos los archivos de esta lista; el manifiesto no incluye su propia huella.",
@@ -22,18 +22,18 @@
     },
     {
       "ruta": "CONTENIDO_ENTREGA.md",
-      "bytes": 2243,
-      "sha256": "ac04ed26f867dbec5d2a2fdf7b5f9043feecbc38dc19eeda365bb5f978578235"
+      "bytes": 2344,
+      "sha256": "4fc9f2ca05553ea92343c2dbdedc82aa69a69961a2b7e2485f5455335704bb8d"
     },
     {
       "ruta": "README.md",
-      "bytes": 20377,
-      "sha256": "0b8e6ecced14ed06ec35cc00eeb89d7f110645a30a1fadd0e7181fd7b8aeb435"
+      "bytes": 21030,
+      "sha256": "a19637b83eecfc498d64671cdbe590ff99fd85a65ad58f9dfc9d2a3875e0e9d3"
     },
     {
       "ruta": "Taller_5.ipynb",
-      "bytes": 811690,
-      "sha256": "4faaf277fa059001e44cbcb9715400078f5ee40417f1838f8193e8be8e14f924"
+      "bytes": 813575,
+      "sha256": "e413db7f19fa561f3b0f0e9c4c4a8d9ece6442fe43a532484ae6c7364b23b66f"
     },
     {
       "ruta": "U4_sales_forecasting_train.csv",
@@ -96,9 +96,14 @@
       "sha256": "199e887606826c06ae84e6699c4177085481198423f7fd3b45be1c4bbfd5d92c"
     },
     {
+      "ruta": "_revision/estado_enlace_drive.json",
+      "bytes": 767,
+      "sha256": "3c42d4e93a28344a22fe401e5d61b808608c3bebc366b1b71c90d93c2944729e"
+    },
+    {
       "ruta": "_revision/preparar_entrega_final.py",
-      "bytes": 19331,
-      "sha256": "fd62ae07c9845f68570bbc10a23f2b0cb5f9540aeb393c301fd8f8d5ff1ba8ff"
+      "bytes": 19693,
+      "sha256": "71898ad6df215638b5b4e39e055898673bbebf679e8dee5198bf4cacf8e1a98a"
     },
     {
       "ruta": "_revision/preparar_notebook_fase4.py",
@@ -182,8 +187,8 @@
     },
     {
       "ruta": "bitacora.md",
-      "bytes": 45957,
-      "sha256": "c1c01c91996b2b1b933824d4291339253a8976a08e83997f1845025ed4448c1c"
+      "bytes": 47177,
+      "sha256": "6107b68f10d122c42d8196611bdd902e79350ff129b5c3a4443d9fccc925c010"
     },
     {
       "ruta": "evidencias/01_plan_fase2_inicio.png",
@@ -217,8 +222,8 @@
     },
     {
       "ruta": "pendientes_entrega.md",
-      "bytes": 4293,
-      "sha256": "a0de47ea16599e02e749f072398f2a7f043c6bedbe7a251f55b4985ad8ef43c0"
+      "bytes": 4735,
+      "sha256": "9c510bf84b82a36607bff2d23a88dcb76c914a3082838a1918c9d34b9dbc4e56"
     },
     {
       "ruta": "plan_fase_0.md",
@@ -257,8 +262,8 @@
     },
     {
       "ruta": "registro_chat.md",
-      "bytes": 75439,
-      "sha256": "7233b0c5dcc4368bf6ec1d397355824ca4380dddf5af784a585341ccebcc0c04"
+      "bytes": 79370,
+      "sha256": "7e4bdde99391ecd7888c7f5ccdd8dd413dd422975adea42939a2afbca638a2b1"
     },
     {
       "ruta": "requirements.txt",
@@ -445,5 +450,15 @@
       "bytes": 1794,
       "sha256": "8d46857ccce5174a1371240ff384c02fb041eb6d24d982648496bfb05d3c7185"
     }
-  ]
+  ],
+  "drive_compartido": {
+    "url": "https://drive.google.com/drive/folders/1rslViVXFeobgo2o7LFGjIR3rsXADOlUe?usp=sharing",
+    "fecha_validacion": "2026-12-06",
+    "subida_reportada_por_estudiante": true,
+    "alcance": "Personas de la organización propietaria",
+    "validacion": "Validado internamente por el estudiante; se considera funcional según su instrucción.",
+    "confirmacion_literal": "El acceso es para las personas de la organizacion, por lo que ya internamente lo valide, asumelo como funcional",
+    "comprobacion_asistente": "La consulta externa sin sesión no accedió; el navegador mostró una restricción de la organización. No se presenta como acceso público externo.",
+    "estado": "Funcional para destinatarios de la organización, validado por el estudiante."
+  }
 }

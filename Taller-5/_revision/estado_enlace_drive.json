@@ -1,0 +1,10 @@
+{
+  "url": "https://drive.google.com/drive/folders/1rslViVXFeobgo2o7LFGjIR3rsXADOlUe?usp=sharing",
+  "fecha_validacion": "2026-12-06",
+  "subida_reportada_por_estudiante": true,
+  "alcance": "Personas de la organización propietaria",
+  "validacion": "Validado internamente por el estudiante; se considera funcional según su instrucción.",
+  "confirmacion_literal": "El acceso es para las personas de la organizacion, por lo que ya internamente lo valide, asumelo como funcional",
+  "comprobacion_asistente": "La consulta externa sin sesión no accedió; el navegador mostró una restricción de la organización. No se presenta como acceso público externo.",
+  "estado": "Funcional para destinatarios de la organización, validado por el estudiante."
+}

@@ -22,4 +22,4 @@
 
 Se excluyen entornos virtuales, bibliotecas descargadas, cachés de Matplotlib, archivos temporales, historial `.git`, otras materias y copias recursivas de la entrega. Los gráficos y las capturas se conservan dentro del notebook y como archivos separados.
 
-Para Drive, subir la carpeta organizada y comprobar el enlace de lectura. Para GitHub, se conserva la estructura en `Taller-5/`. El ZIP facilita trasladar el proyecto; no reemplaza la revisión del notebook o las condiciones de la actividad. La exportación del chat será el último paso y requerirá actualizar los manifiestos y las copias.
+Para Drive, conservar la carpeta organizada y el enlace de lectura informado en el notebook; la validación y el alcance de acceso se registran según confirme el estudiante. Para GitHub, se conserva la estructura en `Taller-5/`. El ZIP facilita trasladar el proyecto; no reemplaza la revisión del notebook o las condiciones de la actividad. La exportación del chat será el último paso y requerirá actualizar los manifiestos y las copias.

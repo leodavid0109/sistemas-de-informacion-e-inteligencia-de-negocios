@@ -495,6 +495,34 @@ En cada intercambio se indicarán solicitud, modelo, tiempo disponible, decision
 
 - **Preguntas nuevas:** ninguna; la organización y la publicación en GitHub fueron autorizadas en la solicitud.
 
+## Intercambio 28 — Enlace de Drive recibido y consulta de acceso
+
+- **Fecha:** 6 de diciembre de 2026, America/Bogota.
+- **Solicitud literal:** «Ya subi el archivo al Drive, este es su enlace para compartirlo». Enlace: https://drive.google.com/drive/folders/1rslViVXFeobgo2o7LFGjIR3rsXADOlUe?usp=sharing. Añadió: «Deje el estado de privacidad en cualquiera con el enlace puede verlo».
+- **Modelo:** Codex, basado en GPT-6; variante exacta no disponible.
+- **Inicio de medición:** 2026-12-06 17:28:37, America/Bogota.
+- **Cierre del primer bloque de revisión:** 2026-12-06 17:30:15, America/Bogota.
+- **Tiempo registrado:** 1 minuto y 38 segundos entre marcas verificables; no representa tiempo exclusivo de cómputo, actividad personal del estudiante o una medición del proceso de subida.
+- **Trabajo:** revisión del enlace; consulta externa sin cookies ni credenciales y apertura del navegador. La primera redirigió a inicio de sesión y el navegador indicó una restricción de la organización propietaria. No se cambiaron permisos, no se cambió de cuenta y no se eludió la restricción.
+- **Aclaración posterior:** el estudiante precisó el alcance organizacional y comunicó su validación interna en el intercambio 29. Se adopta ese alcance; el resultado externo no se trata como un bloqueo para sus destinatarios previstos.
+- **Estado:** subida reportada por el estudiante; registro de su validación interna y enlace continuados en intercambio 29.
+
+## Intercambio 29 — Validación interna aceptada y enlaces sincronizados
+
+- **Fecha:** 6 de diciembre de 2026, America/Bogota.
+- **Instrucción literal:** «El acceso es para las personas de la organizacion, por lo que ya internamente lo valide, asumelo como funcional».
+- **Modelo:** Codex, basado en GPT-6; variante exacta no disponible.
+- **Inicio de medición de la continuación:** 2026-12-06 17:30:15, America/Bogota.
+- **Cierre de medición de actualización documental:** 2026-12-06 17:31:11, America/Bogota.
+- **Tiempo registrado:** 56 segundos entre marcas verificables. Excluye esta actualización final, la regeneración de las copias y su publicación posterior; no representa tiempo exclusivo de cómputo ni tiempo de validación personal del estudiante.
+- **Decisión adoptada:** considerar funcional el enlace para personas de la organización, según la validación interna comunicada por el estudiante. No se afirma acceso público externo o comprobación del contenido de Drive por parte del asistente.
+- **Trabajo realizado:** enlace de Drive incorporado al inicio y fuentes del notebook, README del taller y del repositorio; inventarios actualizados para marcar subida y acceso organizacional como confirmados por el estudiante. Estado documentado en _revision/estado_enlace_drive.json y metadatos del notebook. Carpeta organizada, manifiestos y ZIP regenerados; cambios sincronizados en el repositorio autorizado.
+- **Actualización de versiones:** los cambios del notebook y la documentación se reflejan en la copia local y en GitHub; no actualizan automáticamente el archivo que el estudiante ya subió a Drive. La versión final se actualizará al incorporar los anexos que falten.
+- **Conservación:** código de las 45 celdas, salidas, fuente, SQLite, simulación, gráficos, capturas y reflexión validados conservados. Fases 0–5 cerradas; no se requiere repetir el análisis para añadir este enlace.
+- **Pendientes:** comprensión individual por el estudiante; revisión y actualización de la versión final, exportación real del chat como último paso, sustentación según su estado y entrega en Moodle.
+- **Preguntas nuevas:** ninguna; se acepta la validación solicitada sin pedir permisos públicos externos adicionales.
+- **Estado:** enlace de Drive incorporado y considerado funcional para la organización; registro y documentación actualizados.
+
 ## Estado del proyecto
 
 | Elemento | Estado |
@@ -505,7 +533,7 @@ En cada intercambio se indicarán solicitud, modelo, tiempo disponible, decision
 | Plan de Fase 0 | Aprobado expresamente por el estudiante |
 | Notebook del informe | Fases 0–5 cerradas en el chat; pendientes de entrega separados; 118 celdas, 45 de código, dos gráficos y tres capturas embebidos |
 | Acceso local | Ejecutado desde las dos ubicaciones locales admitidas |
-| Acceso Colab/Drive | Alternativa preparada; carpeta y ZIP locales organizados; subida y enlace de Drive pendientes |
+| Acceso Colab/Drive | Subida y acceso de Drive para la organización validados por el estudiante; enlace incorporado. Autenticación Colab no probada |
 | Repositorio GitHub | Taller-5 publicado en main, README actualizado, enlace en notebook y acceso público verificado |
 | Evidencias y reproducibilidad | Salidas, trayectorias, resúmenes, SQL y verificaciones disponibles; bitácora resumida y tres capturas reales incorporadas; exportación final del chat pendiente |
 | Tratamiento de nulos | Conservarlos; decisión ratificada al cerrar Fase 0 |

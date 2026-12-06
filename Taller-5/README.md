@@ -80,7 +80,7 @@ Esto también actualiza las salidas guardadas del notebook. No ejecutes la utili
 - Los porcentajes en las tablas de faltantes están en escala 0–100.
 - Las verificaciones personales del estudiante se registrarán cuando las comunique; no equivalen a los controles automáticos.
 
-La base dimensional `bi.db` ya está generada. La carpeta compartida de entrega sigue pendiente; la captura del plan aprobado ya está incorporada; el inventario actualizado está en 5.3 del notebook.
+La base dimensional `bi.db` ya está generada. La carpeta compartida de entrega fue aportada y validada internamente por el estudiante; la captura del plan aprobado ya está incorporada; el inventario actualizado está en 5.3 del notebook.
 
 ## Revisión de la Fase 1
 
@@ -144,7 +144,7 @@ La preparación incorporó únicamente Markdown: las 45 celdas de código y sus 
 
 La sección 5 conserva la respuesta original del estudiante. La sección 5.1 contiene una redacción basada en esa experiencia, 5.2 contrasta las verificaciones personales con los registros y 5.3 presenta el inventario de entrega. El estudiante confirmó que la reflexión representa su experiencia y cerró la fase. Los ajustes concretos que no detalló no se atribuyen a su intervención.
 
-Pendientes principales: comprobación individual por el estudiante; enlace de Drive y prueba de acceso sin autenticar; exportación final del chat como anexo complementario; confirmación de sustentación y entrega en Moodle. No se ha publicado ni entregado el proyecto desde este chat.
+Pendientes principales: comprobación individual por el estudiante; exportación final del chat como anexo complementario; revisión de la versión final, confirmación de sustentación y entrega en Moodle. GitHub está publicado; la subida a Drive y el acceso organizacional fueron validados por el estudiante.
 
 ## Bitácora resumida y evidencia de aprobación
 
@@ -170,4 +170,8 @@ Se ejecutaron las 45 celdas de código desde una copia aislada de esta estructur
 
 ## Estado de publicación en GitHub
 
-El Taller 5 está publicado en `main`, con acceso público verificado sin autenticación. Se contrastaron los archivos mediante sus identificadores de contenido de Git; el Taller 6 y su configuración se conservaron. La referencia de la primera revisión está en `_revision/publicacion_github_taller5.json`. La carpeta organizada para Drive está preparada localmente, pero aún no se ha subido ni incorporado su enlace.
+El Taller 5 está publicado en `main`, con acceso público verificado sin autenticación. Se contrastaron los archivos mediante sus identificadores de contenido de Git; el Taller 6 y su configuración se conservaron. La referencia de la primera revisión está en `_revision/publicacion_github_taller5.json`. El estudiante confirmó la subida a Drive y el acceso para personas de la organización. Su enlace está incorporado al notebook y la documentación.
+
+## Carpeta compartida en Drive
+
+[Abrir carpeta del proyecto](https://drive.google.com/drive/folders/1rslViVXFeobgo2o7LFGjIR3rsXADOlUe?usp=sharing). **Acceso:** personas de la organización propietaria. El estudiante confirmó que la validó internamente y pidió asumirla como funcional. Se conserva esa validación sin afirmar acceso público externo. La copia local y el ZIP incorporan el enlace; sus cambios posteriores no se suben automáticamente a Drive. Al cerrar los anexos finales se deberá actualizar allí la versión que corresponda.
