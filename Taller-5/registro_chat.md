@@ -543,17 +543,69 @@ En cada intercambio se indicarán solicitud, modelo, tiempo disponible, decision
 - **Preguntas nuevas:** ninguna; exportación y sincronización expresamente autorizadas.
 - **Estado:** anexo de mensajes exportado e incorporado; queda reemplazar la versión de Drive y completar los pendientes individuales, sustentación según su estado y entrega en Moodle.
 
+## Intercambio 31 — Revisión final y copia de entrega para Moodle
+
+- **Fecha:** 6 de diciembre de 2026, America/Bogota.
+- **Solicitud literal:** «Ya reemplacé el ZIP y el notebook en Drive. Hagamos una revisión final de los entregables y dime qué queda pendiente antes de subir el notebook a Moodle. Ignora la seccion de las respuestas de la sustentacion individual, esta no se realizara por temas de tiempo».
+- **Modelo:** Codex; configuración del chat consultada en este intercambio: gpt-6.1-sol. No se atribuye esa configuración a los mensajes históricos sin dato individual.
+- **Inicio de medición:** 2026-12-06 17:42:32, America/Bogota.
+- **Cierre de medición de auditoría y preparación:** 2026-12-06 17:45:42, America/Bogota.
+- **Tiempo registrado:** 3 minutos y 10 segundos entre marcas verificables. Excluye esta actualización final y su comprobación; no representa tiempo exclusivo de cómputo ni actividad realizada por el estudiante.
+- **Confirmación de Drive:** el estudiante indicó que reemplazó tanto el ZIP como el notebook. Se acepta su confirmación y se conserva el acceso organizacional previamente validado por él; no se repite una prueba pública externa.
+- **Alcance de la revisión:** técnica y documental. La sección de respuestas individuales queda fuera por instrucción del estudiante, sin generar, evaluar o presentar respuestas como completas. Esta decisión no se atribuye al profesor. La sustentación real conserva su estado externo no confirmado, sin acreditarla mediante esta revisión del archivo.
+- **Versión revisada:** proyecto y GitHub en commit 8a63449626f9ecbd9511b6b4ad43e21f77279faa, confirmado mediante consulta Git sin credenciales. Carpeta y ZIP de 93 archivos; todas las huellas del manifiesto coinciden con la copia local y el repositorio. ZIP íntegro y cada archivo coincide con la carpeta.
+- **Notebook:** 119 celdas, 45 de código en orden y con salidas guardadas; sin salidas de error ni stderr no vacío. Código sintácticamente válido, dos gráficos embebidos idénticos a sus PNG y tres capturas adjuntas idénticas a sus originales. Arquitectura, resumen del pitch, reflexión validada, bitácora resumida y anexo presentes.
+- **Controles y datos:** 14, 18, 30 y 41 controles guardados satisfactorios en Fases 0–3. SQLite íntegra, sin fallos de claves externas: 182 filas de calendario, 45 versiones iniciales y 8.190 hechos. Trayectorias (10.000, 52), costos coherentes con 50.000 galones, semilla 20261206; P90 redondeado US$10.999.100 y 9.000 escenarios cubiertos. Exportación del chat: 124 mensajes y 29 turnos, corte documentado.
+- **Ajuste útil para Moodle:** se detectaron enlaces de archivos relativos, adecuados para la carpeta del proyecto pero no para abrir un notebook descargado por separado. Se preparó una copia independiente llamada entrega/Vivas_Dallos_Leonard_David_A5.ipynb con 34 enlaces convertidos a URLs completas del repositorio y la nota de omisión individual solicitada. No se cambiaron el código, las salidas, la reflexión validada o las capturas. El nombre adapta el patrón de entrega al notebook autorizado.
+- **Archivos ya subidos:** el notebook original del proyecto, la carpeta organizada, el ZIP y la revisión de GitHub permanecen intactos. Esta revisión no obliga a volver a reemplazarlos en Drive. La copia para Moodle se conserva separada; no se vuelve a exportar el chat ni se modifica su corte.
+- **Evidencia local de revisión:** entrega/revision_final_entrega.json y utilidad _publicacion_taller5/revision_final_moodle.py. Esta actualización del registro y de la bitácora se conserva en la carpeta de trabajo, separada de la instantánea ya subida y verificada.
+- **Pendiente dentro del alcance solicitado:** subir Vivas_Dallos_Leonard_David_A5.ipynb a la actividad A5 de Moodle y confirmar el envío, conservando el comprobante. No se efectúa la entrega en Moodle desde este chat.
+- **Preguntas nuevas:** ninguna; se presenta el resultado de revisión y el archivo preparado para subir.
+- **Estado:** revisión técnica satisfactoria y copia para Moodle preparada. Sección individual omitida por decisión del estudiante; archivos de Drive conservados; carga y confirmación en Moodle pendientes.
+
+## Intercambio 32 — Envío confirmado en Moodle y cierre del Taller 5
+
+- **Fecha:** 6 de diciembre de 2026, America/Bogota.
+- **Confirmación literal del estudiante:** «Ya subí el notebook a Moodle y confirmé el envío. Actualiza el registro y demos por cerrado el Taller 5.».
+- **Modelo:** Codex; último modelo configurado consultado en este chat: gpt-6.1-sol. No se infiere el modelo de cada turno histórico.
+- **Inicio de medición:** 2026-12-06 17:51:23, America/Bogota.
+- **Cierre de medición de revisión y preparación del cierre:** 2026-12-06 17:52:00, America/Bogota.
+- **Tiempo registrado:** 37 segundos entre marcas verificables. Excluye la escritura final de este registro y la respuesta final; no representa tiempo exclusivo de cómputo ni tiempo empleado por el estudiante en Moodle.
+- **Entrega:** el estudiante confirmó que subió el notebook a Moodle y confirmó el envío. Se registra su declaración expresa como fuente de esta confirmación; no se atribuye al asistente una entrega o inspección del comprobante en la plataforma.
+- **Cierre solicitado y registrado:** Taller 5 cerrado por instrucción del estudiante. Fases 0–5 cerradas, revisión final completada y envío de Moodle confirmado por él.
+- **Alcance conservado:** sección individual omitida por decisión del estudiante, sin respuestas generadas o evaluadas. No se acredita una sustentación oral real o evaluación del profesor que no haya sido reportada.
+- **Archivos:** registro y bitácora de trabajo actualizados; cierre documentado en entrega/cierre_taller_5.json. El notebook para Moodle, el notebook del proyecto y el ZIP permanecieron intactos, contrastados contra las huellas de la revisión final. No se regeneraron los archivos ya entregados ni se modificó el corte del anexo del chat.
+- **Preguntas nuevas:** ninguna.
+- **Estado final:** Taller 5 cerrado; sin tareas activas de este taller en el chat. La evaluación del profesor no forma parte de este cierre.
+
+## Intercambio 33 — Sincronización de los registros de cierre en GitHub
+
+- **Fecha:** 6 de diciembre de 2026, America/Bogota.
+- **Solicitud literal:** «Sincroniza también el registro y la bitácora de cierre en GitHub, sin modificar el notebook ni el ZIP que ya entregué.».
+- **Modelo:** Codex; último modelo configurado consultado: gpt-6.1-sol. No se infiere el modelo de cada turno histórico.
+- **Inicio de medición:** 2026-12-06 17:52:38, America/Bogota.
+- **Cierre de medición de comprobación y preparación de registros:** 2026-12-06 17:53:16, America/Bogota.
+- **Tiempo registrado:** 38 segundos entre marcas verificables. Excluye esta escritura final y las operaciones de commit, publicación y verificación posteriores; no representa tiempo exclusivo de cómputo.
+- **Alcance:** sincronizar exclusivamente registro_chat.md y bitacora.md de la carpeta de trabajo en Taller-5/ del repositorio autorizado. Se incluyen la revisión final, el envío de Moodle confirmado por el estudiante y el cierre del Taller 5.
+- **Archivos protegidos:** notebook de trabajo, notebook de la copia organizada, copia para Moodle, notebook del repositorio y ZIP entregado. Se registraron sus SHA-256 y se conservan sin cambios. No se regenera la carpeta de entrega, el ZIP, el manifiesto o la exportación del chat.
+- **Instantánea entregada:** el manifiesto y el anexo mantienen su versión y corte; estos dos registros de cierre son una actualización documental posterior a esa instantánea. No se requiere reemplazar archivos en Drive o Moodle por esta sincronización.
+- **Verificación de alcance:** el cambio de Git se limita a Taller-5/registro_chat.md y Taller-5/bitacora.md; la publicación se realiza en main y se contrasta con su referencia remota.
+- **Preguntas nuevas:** ninguna; sincronización expresamente autorizada.
+- **Estado:** Taller 5 permanece cerrado, con envío de Moodle confirmado por el estudiante y registro y bitácora de cierre sincronizados en el repositorio al completar esta operación.
+
 ## Estado del proyecto
 
 | Elemento | Estado |
 |---|---|
+| Cierre del Taller 5 | Cerrado por solicitud expresa; envío en Moodle confirmado por el estudiante el 06/12/2026 |
 | Comprensión de instrucciones y entregables | Explicada en el chat |
 | Cambio de informe PDF a notebook | Autorización comunicada por el estudiante |
 | Registro de conversación | Síntesis actualizada y exportación de mensajes en anexos/chat_taller5.md y .json, con corte documentado |
 | Plan de Fase 0 | Aprobado expresamente por el estudiante |
-| Notebook del informe | Fases 0–5 cerradas en el chat; pendientes de entrega separados; 119 celdas, 45 de código, dos gráficos y tres capturas embebidos |
+| Notebook del informe | Vivas_Dallos_Leonard_David_A5.ipynb entregado en Moodle según confirmación del estudiante; 119 celdas, 45 de código, dos gráficos y tres capturas |
 | Acceso local | Ejecutado desde las dos ubicaciones locales admitidas |
-| Acceso Colab/Drive | Subida y acceso de Drive para la organización validados por el estudiante; enlace incorporado. Autenticación Colab no probada |
+| Acceso Colab/Drive | ZIP y notebook reemplazados y acceso organizacional validados por el estudiante; enlace incorporado. Autenticación Colab no probada |
+| Revisión final para Moodle | Satisfactoria; notebook subido y envío confirmado por el estudiante; sección individual omitida por su decisión |
 | Repositorio GitHub | Taller-5 publicado en main, README actualizado, enlace en notebook y acceso público verificado |
 | Evidencias y reproducibilidad | Salidas, trayectorias, resúmenes, SQL y verificaciones disponibles; bitácora resumida y tres capturas reales incorporadas; exportación del chat incorporada con corte documentado |
 | Tratamiento de nulos | Conservarlos; decisión ratificada al cerrar Fase 0 |
@@ -564,6 +616,6 @@ En cada intercambio se indicarán solicitud, modelo, tiempo disponible, decision
 | Fase 2 | Cerrada por el estudiante tras confirmar resultados y controles |
 | Fase 3 | Cerrada tras confirmar los dos gráficos y su legibilidad |
 | Fase 4 | Preparación cerrada por solicitud del estudiante; seis respuestas correctas; ensayo no reportado |
-| Sustentación real | Pendiente; no se presume realizada desde el chat |
+| Sustentación real | No confirmada; no se acredita por el cierre documental o por el envío en Moodle |
 | Fase 5 | Reflexión validada y fase cerrada expresamente por el estudiante |
 | Verificaciones personales del estudiante | Fase 0: fechas, conteos y faltantes; Fase 1: tablas y conteos; Fase 2: resultados y controles; Fase 3: gráficos y legibilidad; las cuatro cerradas |

@@ -436,3 +436,25 @@ Se identificó este chat mediante las herramientas de Codex y se leyeron las cua
 La transcripción Markdown y el JSON conservan preguntas, aprobaciones, comentarios y respuestas; no se reconstruyeron a partir de la bitácora resumida. Se excluyeron herramientas, comandos y elementos de razonamiento, y se enlazaron las tres capturas originales. El último turno estaba en curso; las actualizaciones y la respuesta final posteriores al corte no están incluidas. La configuración del chat observada fue gpt-6.1-sol, esfuerzo high; no se atribuye a cada mensaje histórico porque la fuente no expone ese dato por turno.
 
 Se añadió el anexo al notebook y se actualizaron README, pendientes y carpeta organizada; se regeneran manifiestos y ZIP y se sincroniza el repositorio. La revisión no modifica datos, SQLite, gráficos, código, salidas o reflexión validada. Se documentan los archivos a reemplazar en Drive; no se actualiza Drive automáticamente.
+
+## Revisión final después del reemplazo en Drive
+
+El estudiante confirmó que reemplazó el ZIP y el notebook, y solicitó revisar la entrega excluyendo la sección de respuestas individuales por disponibilidad de tiempo. Se registra esa omisión como decisión del estudiante, sin marcar respuestas como completas o atribuir una exención al profesor.
+
+Se verificaron los 93 archivos contra el manifiesto, ZIP y copia de GitHub, la integridad de SQLite y sus conteos, las 45 celdas con salidas guardadas y sin errores, los 103 controles guardados de Fases 0–3, la coherencia de costos y P90, los dos gráficos, las tres capturas y la exportación de 124 mensajes. La revisión no repitió la ejecución completa ni acreditó una interfaz Jupyter. Los archivos ya subidos permanecieron intactos.
+
+Se preparó `entrega/Vivas_Dallos_Leonard_David_A5.ipynb` como copia separada para Moodle: código, salidas, reflexión y adjuntos conservados; 34 enlaces relativos de Markdown convertidos a URLs completas de GitHub para que los anexos abran al descargar el archivo por separado. La sección individual está marcada como omitida según la instrucción recibida. La evidencia de revisión y las huellas están en `entrega/revision_final_entrega.json`.
+
+La copia original del proyecto y el ZIP no se regeneraron, evitando otro reemplazo en Drive por esta revisión. La actualización de bitácora y registro queda en la carpeta de trabajo. Dentro del alcance técnico solicitado, falta subir la copia para Moodle y confirmar el envío. La sustentación real es externa al archivo y no se acredita como realizada.
+
+## Cierre del Taller 5 — envío confirmado por el estudiante
+
+El 6 de diciembre de 2026 el estudiante indicó: «Ya subí el notebook a Moodle y confirmé el envío. Actualiza el registro y demos por cerrado el Taller 5.». Se registra el envío y su confirmación en Moodle según su declaración, y se cierra el Taller 5 por solicitud expresa. No se inspeccionó el comprobante ni se atribuye al asistente la entrega en la plataforma.
+
+Se conservaron sin cambios el notebook para Moodle, el notebook del proyecto y el ZIP, verificados por sus huellas contra la revisión final. Este cierre solo actualiza los registros de trabajo y el archivo de cierre; no cambia los archivos entregados, las respuestas individuales omitidas o el corte de la exportación del chat. Sin tareas activas del taller; no se atribuye una evaluación o sustentación real no reportada.
+
+## Sincronización de los registros de cierre en GitHub
+
+El estudiante solicitó: «Sincroniza también el registro y la bitácora de cierre en GitHub, sin modificar el notebook ni el ZIP que ya entregué.». Se sincronizan exclusivamente `registro_chat.md` y `bitacora.md` en `Taller-5/`, incluyendo la revisión final y su confirmación del envío de Moodle y cierre. El notebook de trabajo, las copias del proyecto y de Moodle, el notebook del repositorio y el ZIP entregado se protegen mediante contraste de sus huellas. No se ejecuta el generador de entrega ni se modifica el manifiesto o el corte de la transcripción.
+
+El manifiesto permanece como evidencia de la instantánea entregada; los dos registros de cierre son documentación posterior a esa instantánea. Esta sincronización no requiere sustituir de nuevo archivos en Drive o Moodle. Taller 5 cerrado.
