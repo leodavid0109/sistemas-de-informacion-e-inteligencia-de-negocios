@@ -1,0 +1,2 @@
+# Conservar los cuadernos byte por byte, incluidas sus salidas y huellas.
+*.ipynb -text
