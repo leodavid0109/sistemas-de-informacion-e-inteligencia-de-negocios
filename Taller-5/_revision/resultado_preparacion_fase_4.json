@@ -1,0 +1,22 @@
+{
+  "materiales_fase4_preparados": true,
+  "codigo_y_salidas_previas_conservados": true,
+  "datos_y_graficos_sin_cambios": true,
+  "fragmentos_extraidos_del_codigo_real": true,
+  "nuevas_celdas_markdown": 13,
+  "celdas_totales": 110,
+  "celdas_codigo": 45,
+  "pregunta_actual": 1,
+  "respuesta_recibida": false,
+  "prueba_del_cambio_ejecutada": false,
+  "sustentacion_real_reportada": false,
+  "huellas_preservadas": {
+    "bi.db": "891d289468b2c8435692a6a1349b9a74818a56c164ffe861f21162cc9de1c240",
+    "U4_sales_forecasting_train.csv": "4a95fb9cde1ad7239b52065d2ce578a057a407ef3c49ab2a95bae4253df8ba88",
+    "salidas/fase_2/resumen_simulacion.json": "1e96ddcef92107c491dd08542c42f67163e756c9cf23575a5cf427f418bc4da7",
+    "salidas/fase_2/costos_anuales.csv": "260682311f7c48547097203ffe40abe23690b5dd814fd1a3c02a34ef714c1d68",
+    "salidas/fase_2/trayectorias_combustible.npz": "9bfcace53bde8a26b2a5e4cede579631198487e3e1e2781d220eb8d6bd947240",
+    "graficos/01_evolucion_combustible.png": "871a3bbd7595f8f0829727e310ef8722997904963e5791aa2ee1181beec5aefc",
+    "graficos/02_riesgo_presupuesto.png": "f15df4a45e8f1140712dda5b0ab65da346739be74d47d93fdeaf7d4cb7868743"
+  }
+}

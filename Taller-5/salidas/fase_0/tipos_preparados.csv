@@ -1,0 +1,13 @@
+﻿Columna,Tipo preparado,Faltantes
+Store,int64,0
+Date,datetime64[us],0
+Temperature,Float64,0
+Fuel_Price,Float64,0
+MarkDown1,Float64,4158
+MarkDown2,Float64,5269
+MarkDown3,Float64,4577
+MarkDown4,Float64,4726
+MarkDown5,Float64,4140
+CPI,Float64,585
+Unemployment,Float64,585
+IsHoliday,bool,0

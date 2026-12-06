@@ -1,0 +1,39 @@
+{
+  "procedencia": "Tres capturas aportadas por el estudiante en este chat.",
+  "orden": "Plan previo, parámetros y aprobación expresa de Fase 2.",
+  "archivos": [
+    {
+      "archivo": "01_plan_fase2_inicio.png",
+      "origen_aportado": "codex-clipboard-e46bd87e-57ed-470f-b820-1398b6906739.png",
+      "pixeles": [
+        827,
+        678
+      ],
+      "bytes": 80493,
+      "sha256": "21dce4d61661d0f76b93db398b059c0912514f540a92c0af604b99a9dcd131f4",
+      "transformaciones": "Ninguna; copia exacta del PNG aportado."
+    },
+    {
+      "archivo": "02_plan_fase2_parametros.png",
+      "origen_aportado": "codex-clipboard-5b573e9e-48cc-4b0a-998e-0243aab4a0fc.png",
+      "pixeles": [
+        807,
+        560
+      ],
+      "bytes": 51254,
+      "sha256": "5e7329585ca4c19a398ca0468390287427e4fe368aaf05a5906a552eeadd39d0",
+      "transformaciones": "Ninguna; copia exacta del PNG aportado."
+    },
+    {
+      "archivo": "03_plan_fase2_aprobacion.png",
+      "origen_aportado": "codex-clipboard-dde49724-b361-4829-b505-f869d5bb92ed.png",
+      "pixeles": [
+        772,
+        377
+      ],
+      "bytes": 45408,
+      "sha256": "7e2b9fb0833325c7775bf6aff5dd2e3ebf42e7ec452246b8825145a1646a43a2",
+      "transformaciones": "Ninguna; copia exacta del PNG aportado."
+    }
+  ]
+}

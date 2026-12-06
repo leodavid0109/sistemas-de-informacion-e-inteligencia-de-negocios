@@ -1,0 +1,444 @@
+{
+  "taller": 5,
+  "fecha_utc": "2026-12-06T22:23:30.514021+00:00",
+  "estado": "Proyecto organizado; pendientes individuales, Drive, chat exportado y entrega según pendientes_entrega.md.",
+  "exportacion_chat_incluida": false,
+  "criterio": "Todos los archivos de esta lista; el manifiesto no incluye su propia huella.",
+  "archivos": [
+    {
+      "ruta": ".gitattributes",
+      "bytes": 83,
+      "sha256": "0992c5c07c5dbc9bbed23b56e8be87b4f2f2eefd5253e35b2d457a0376a7d1b4"
+    },
+    {
+      "ruta": ".gitignore",
+      "bytes": 146,
+      "sha256": "8777a09232632e7dc3dc61da7ed375d80e259b9e34b3ad7047e9eeb6225340b7"
+    },
+    {
+      "ruta": "Actividad Práctica Módulo 5 Modelado Dimensional y Minimalismo para el iPad del CFO.pdf",
+      "bytes": 625475,
+      "sha256": "7b7ec1b1fd560e9644c770f0c596d61a0e1d0acae7db26fe3dc98e138416bb13"
+    },
+    {
+      "ruta": "CONTENIDO_ENTREGA.md",
+      "bytes": 2243,
+      "sha256": "ac04ed26f867dbec5d2a2fdf7b5f9043feecbc38dc19eeda365bb5f978578235"
+    },
+    {
+      "ruta": "README.md",
+      "bytes": 19913,
+      "sha256": "0c11f79ab96e45a09ecd5d3ae5e15e7d68e0b2f6d6c3bd547890f958811c0572"
+    },
+    {
+      "ruta": "Taller_5.ipynb",
+      "bytes": 811268,
+      "sha256": "f66862b391d8e94f8a96d52d378c83bb6b728469ff145a984c604b8c3b282a12"
+    },
+    {
+      "ruta": "U4_sales_forecasting_train.csv",
+      "bytes": 600478,
+      "sha256": "4a95fb9cde1ad7239b52065d2ce578a057a407ef3c49ab2a95bae4253df8ba88"
+    },
+    {
+      "ruta": "Unidad_5.ipynb",
+      "bytes": 14421,
+      "sha256": "3e44f18d77053bd702ffe2fca163201ccced1ccf9d3cbae797d997730af1d502"
+    },
+    {
+      "ruta": "_revision/README.md",
+      "bytes": 811,
+      "sha256": "bfe50a1a595207bcfc56a076bbacc2d63043d3b7cf617bed54435b4f9da0cb50"
+    },
+    {
+      "ruta": "_revision/ampliar_explicacion_nulos.py",
+      "bytes": 13304,
+      "sha256": "c7539a7e37f2d2956477ef6367c4af15518d82734da2c15ee82e1ecd147d901c"
+    },
+    {
+      "ruta": "_revision/ampliar_notebook_fase1.py",
+      "bytes": 32793,
+      "sha256": "1f9e7f95ee4974dab459e10a5888ea90360b41f2a1e4df34913403571f70cfd4"
+    },
+    {
+      "ruta": "_revision/ampliar_notebook_fase2.py",
+      "bytes": 25788,
+      "sha256": "a44006403048d34420f2d6e22282970dbe82fcdb8772c968d8d43c61aa100258"
+    },
+    {
+      "ruta": "_revision/ampliar_notebook_fase3.py",
+      "bytes": 24721,
+      "sha256": "968bc86031a259230e36cc6d2c382cedb53b536255a2cd9b904922a5b4090dd2"
+    },
+    {
+      "ruta": "_revision/comprobacion_practica_fase4_pregunta1.json",
+      "bytes": 1249,
+      "sha256": "72a8d74533e9a4322aefeca5077abbb5fe5006b148d2ada9168a0c638b32cea8"
+    },
+    {
+      "ruta": "_revision/comprobacion_practica_fase4_pregunta2.json",
+      "bytes": 5298,
+      "sha256": "4af5d829a2b78b8c86be57074464a75526ab74b5d139163f75434bf04beb6388"
+    },
+    {
+      "ruta": "_revision/comprobacion_practica_fase4_pregunta3.json",
+      "bytes": 5346,
+      "sha256": "b1706e71d84700259a379ed349c0c231758b2697d9565aeb2b2096fc71ae0e81"
+    },
+    {
+      "ruta": "_revision/crear_notebook_fase0.py",
+      "bytes": 27500,
+      "sha256": "364a2976df21e4c9bf5fa72a4ad400080bf6a83e9de5ffc50b49883b12502be9"
+    },
+    {
+      "ruta": "_revision/ejecutar_notebook.py",
+      "bytes": 3781,
+      "sha256": "199e887606826c06ae84e6699c4177085481198423f7fd3b45be1c4bbfd5d92c"
+    },
+    {
+      "ruta": "_revision/preparar_entrega_final.py",
+      "bytes": 19301,
+      "sha256": "d49272f5aefaa698fb559610a4663369073dbf8622b8ca3be301ed6ab1cf037f"
+    },
+    {
+      "ruta": "_revision/preparar_notebook_fase4.py",
+      "bytes": 17709,
+      "sha256": "88bcada5edda924196126c47eb156fa657f34b2d0b631b829ce0365124f31972"
+    },
+    {
+      "ruta": "_revision/registrar_practica_pregunta2.py",
+      "bytes": 7843,
+      "sha256": "8d955e93dceb951ec546d9b46075d12ed2c56e654a55445b25fc220f40626b86"
+    },
+    {
+      "ruta": "_revision/resultado_preparacion_fase_4.json",
+      "bytes": 1196,
+      "sha256": "4d9dfe2e2596749b729506b76c573a7e5599dc1268920c62c49bb49246e858de"
+    },
+    {
+      "ruta": "_revision/resultado_revision_carpeta_entrega.json",
+      "bytes": 613,
+      "sha256": "998ea40d5b62e37e791c9464f2c1b90f8be624362a64c1b25bdd9908e8ddcf50"
+    },
+    {
+      "ruta": "_revision/resultado_verificacion_fase_0.json",
+      "bytes": 773,
+      "sha256": "5d750434818f583e5f5a6d97629080146b7997c2471152591fb0ba6382337bc3"
+    },
+    {
+      "ruta": "_revision/resultado_verificacion_fase_1.json",
+      "bytes": 1444,
+      "sha256": "400c96f6bb194f9351d199cb52afcb4736fefe3587764ecf324ef800c75736ae"
+    },
+    {
+      "ruta": "_revision/resultado_verificacion_fase_2.json",
+      "bytes": 808,
+      "sha256": "e1cae776e2557f068a65d7572978dfe713a0d595573a2ea44de63beb6cf71c0e"
+    },
+    {
+      "ruta": "_revision/resultado_verificacion_fase_3.json",
+      "bytes": 1283,
+      "sha256": "f532b2027cb47516aa7051b254cb6a30361c03193ad26130a279bb618c950d69"
+    },
+    {
+      "ruta": "_revision/verificar_fase0.py",
+      "bytes": 4414,
+      "sha256": "4cefc41d2da2087792e41c171224deead2c4ee339d3f87bacaf743f361cbd6ec"
+    },
+    {
+      "ruta": "_revision/verificar_fase1.py",
+      "bytes": 9272,
+      "sha256": "b2cd06297c990fc9b256c0741747c4e8ad232dd6158c26fa25b4e5a2a14693d5"
+    },
+    {
+      "ruta": "_revision/verificar_fase2.py",
+      "bytes": 7373,
+      "sha256": "105d1d2dae60591cf97a3a384c4af7d533f37c5070c44a2c5f5697b885cbbbb0"
+    },
+    {
+      "ruta": "_revision/verificar_fase3.py",
+      "bytes": 5933,
+      "sha256": "3bfc4b9c3f04b40c1c78588c431de1d8438774d420df99617e1f51464eb27334"
+    },
+    {
+      "ruta": "_revision/vista_ipad_fase3.png",
+      "bytes": 153228,
+      "sha256": "7ef08d06e3e6c2e02ea576604079bde22290143beb3b8b15c6d2a169b08df490"
+    },
+    {
+      "ruta": "anexos/README.md",
+      "bytes": 564,
+      "sha256": "0c2910debf0b66bea188c0a4f63a5c664369b96334850092e9922158477919c4"
+    },
+    {
+      "ruta": "bi.db",
+      "bytes": 868352,
+      "sha256": "891d289468b2c8435692a6a1349b9a74818a56c164ffe861f21162cc9de1c240"
+    },
+    {
+      "ruta": "bitacora.md",
+      "bytes": 45122,
+      "sha256": "0bc5409af6cb848dde450eb1673657ef803e10cf6f1f2aa99b1e8838a56911f9"
+    },
+    {
+      "ruta": "evidencias/01_plan_fase2_inicio.png",
+      "bytes": 80493,
+      "sha256": "21dce4d61661d0f76b93db398b059c0912514f540a92c0af604b99a9dcd131f4"
+    },
+    {
+      "ruta": "evidencias/02_plan_fase2_parametros.png",
+      "bytes": 51254,
+      "sha256": "5e7329585ca4c19a398ca0468390287427e4fe368aaf05a5906a552eeadd39d0"
+    },
+    {
+      "ruta": "evidencias/03_plan_fase2_aprobacion.png",
+      "bytes": 45408,
+      "sha256": "7e2b9fb0833325c7775bf6aff5dd2e3ebf42e7ec452246b8825145a1646a43a2"
+    },
+    {
+      "ruta": "evidencias/manifest_capturas.json",
+      "bytes": 1328,
+      "sha256": "da0573849db415cdd01da82dba8ae6d3c48bcce0196db1cce690fe4361f40d99"
+    },
+    {
+      "ruta": "graficos/01_evolucion_combustible.png",
+      "bytes": 96649,
+      "sha256": "871a3bbd7595f8f0829727e310ef8722997904963e5791aa2ee1181beec5aefc"
+    },
+    {
+      "ruta": "graficos/02_riesgo_presupuesto.png",
+      "bytes": 97383,
+      "sha256": "f15df4a45e8f1140712dda5b0ab65da346739be74d47d93fdeaf7d4cb7868743"
+    },
+    {
+      "ruta": "pendientes_entrega.md",
+      "bytes": 4279,
+      "sha256": "885fd4b94e3420c1f3bcff4b900261f272d3286742c448297e2fdb0a21b9a500"
+    },
+    {
+      "ruta": "plan_fase_0.md",
+      "bytes": 6380,
+      "sha256": "53743ee36988f46fb0f1fb8dfc9f1003d18f0a3b3f07568c9cc4c79d69187758"
+    },
+    {
+      "ruta": "plan_fase_1.md",
+      "bytes": 10590,
+      "sha256": "db8ce03fbe9a7bd2c852d10d8ba4d300d4e16c3a02870b82e0aeca3d245a4e35"
+    },
+    {
+      "ruta": "plan_fase_2.md",
+      "bytes": 8797,
+      "sha256": "eb4a639127a49dfdf011098568b23c45553967e1e80b5a1c4c8a3bc426c266d3"
+    },
+    {
+      "ruta": "plan_fase_3.md",
+      "bytes": 10841,
+      "sha256": "7ffe3b0d7ddfda26f5685c093c90e550ad77b6592f43c8b9586bb9c64b5eba64"
+    },
+    {
+      "ruta": "plan_fase_4.md",
+      "bytes": 9700,
+      "sha256": "5d70e7592f5d1de77a2df866ca55452ac347f417f930bae1b92b235e99cecaab"
+    },
+    {
+      "ruta": "plan_fase_5.md",
+      "bytes": 6365,
+      "sha256": "3775ce217b6ec1436b464de215d9c55b7afb3a659253c8d1a59be1ecf29d5d0b"
+    },
+    {
+      "ruta": "referencias/Modulo5_SistemasInformacion_v3.pdf",
+      "bytes": 10186679,
+      "sha256": "46539db4ec8265a8a1bac0688379d89daac31de761c1d5a55d87d1454b373a4a"
+    },
+    {
+      "ruta": "registro_chat.md",
+      "bytes": 73697,
+      "sha256": "6a9209a6eb0a652556329b4b93d4fa776f745031d15e61e3ba63f714d0c16a75"
+    },
+    {
+      "ruta": "requirements.txt",
+      "bytes": 186,
+      "sha256": "e73db85624f088f9edaeeb28524fb275f5933992bf2236ee0778e0170928de79"
+    },
+    {
+      "ruta": "salidas/fase_0/calidad_columnas.csv",
+      "bytes": 467,
+      "sha256": "b02420cc925058c857b47c83fb2e07620c24d3da39ff13c200e87bf47f694a21"
+    },
+    {
+      "ruta": "salidas/fase_0/controles.csv",
+      "bytes": 586,
+      "sha256": "51e590f31f280769f6a991e3bb1249cfe6fd01a6f9acf1815ae4ff01f47138cb"
+    },
+    {
+      "ruta": "salidas/fase_0/ejemplos_fechas.csv",
+      "bytes": 253,
+      "sha256": "78c2517114cb7045d4bc3c81cd6a7949fadcaf2628ebac45f99936f76ebe484f"
+    },
+    {
+      "ruta": "salidas/fase_0/faltantes_por_ano.csv",
+      "bytes": 872,
+      "sha256": "399f67851f60194b26260fbd2b62a24a727290b14b7e46fbf8090a2df5f6d08f"
+    },
+    {
+      "ruta": "salidas/fase_0/faltantes_por_mes.csv",
+      "bytes": 9065,
+      "sha256": "6c695d93f86debc5029e16a26b603c90d34e0b6d2c541a58dff82f04269e7b90"
+    },
+    {
+      "ruta": "salidas/fase_0/faltantes_por_tienda.csv",
+      "bytes": 8309,
+      "sha256": "4dd8a5278712cce98adcee1e418c1e3ee29fa1812b18d1b426ec007cedcdc203"
+    },
+    {
+      "ruta": "salidas/fase_0/resumen_fase_0.json",
+      "bytes": 2997,
+      "sha256": "73222bf5a81a2b11d7952485fb5608bbed61b3b900bf99470e2fb310dbeb8e88"
+    },
+    {
+      "ruta": "salidas/fase_0/tipos_preparados.csv",
+      "bytes": 301,
+      "sha256": "2c9048202c1fb4da720798c82c9fc922bab535beb28df6c0bd340cef92e31ee9"
+    },
+    {
+      "ruta": "salidas/fase_0/variacion_faltantes_tiendas.csv",
+      "bytes": 231,
+      "sha256": "d5563aa67676d51ef62ed294ef939117a535b893ef0a26a5a4c3520dd8a6b1e8"
+    },
+    {
+      "ruta": "salidas/fase_0/ventanas_faltantes.csv",
+      "bytes": 521,
+      "sha256": "6faac7b7ba863f4ad354633b6d66c62a112435211fcf4583ba8f9c562406fcdf"
+    },
+    {
+      "ruta": "salidas/fase_1/agregacion_mensual.sql",
+      "bytes": 5525,
+      "sha256": "1a42dd352fd2be07d1ecfb8361f36b170ab457199c2c7e39dd92478117b0d0c1"
+    },
+    {
+      "ruta": "salidas/fase_1/agregados_mensuales_cobertura.csv",
+      "bytes": 877308,
+      "sha256": "2b6d15e6b7ddd53c2b1c455d145a0095989ce3d2ebf8b1b37a4963869eeed99f"
+    },
+    {
+      "ruta": "salidas/fase_1/clasificacion_medidas.csv",
+      "bytes": 518,
+      "sha256": "9e0928ff89809bc1f3c8c658a8b9d2d4fcc550930910351f149d5ba2f20f089f"
+    },
+    {
+      "ruta": "salidas/fase_1/controles.sql",
+      "bytes": 2470,
+      "sha256": "9479d56e04ff36f6c94e0ab6d85daa7cd905d6c37987a870fc096241ab04ad8b"
+    },
+    {
+      "ruta": "salidas/fase_1/controles_modelo.csv",
+      "bytes": 755,
+      "sha256": "ef447d07413329bb13069aae7088309a652ba7403b3448c67cbd52329c149fad"
+    },
+    {
+      "ruta": "salidas/fase_1/ejemplos_cobertura.csv",
+      "bytes": 397,
+      "sha256": "f4866a95840f3c60a004c2dd20f6af5b9d36c1d5130e0ba4dbf22b61d60ededf"
+    },
+    {
+      "ruta": "salidas/fase_1/fidelidad_medidas.csv",
+      "bytes": 287,
+      "sha256": "35c69255a9a855ca3355b29a3ef75917544aa2afdda4a05109a5174b0dc63253"
+    },
+    {
+      "ruta": "salidas/fase_1/modelo_estrella.sql",
+      "bytes": 2764,
+      "sha256": "e1876a77d5f2fbc228b0891d1f384d3e8d4f097f11d34fe3df23899ed8882a97"
+    },
+    {
+      "ruta": "salidas/fase_1/muestra_calendario.csv",
+      "bytes": 227,
+      "sha256": "d4e121d64988fc7ba99d5ae06b3d4ea67c0e40f1b5a454e89a6110ad607fcf35"
+    },
+    {
+      "ruta": "salidas/fase_1/muestra_hechos_contexto.csv",
+      "bytes": 327,
+      "sha256": "5e1a7241598f89c7b358ae4abaa9b4dd814e6cc3191105790c8db99454a4566e"
+    },
+    {
+      "ruta": "salidas/fase_1/muestra_tiendas.csv",
+      "bytes": 151,
+      "sha256": "04a54a009b873393b853f6417e9d1ee0ce06271ea1fc7ace22847f09c19b461a"
+    },
+    {
+      "ruta": "salidas/fase_1/resumen_fase_1.json",
+      "bytes": 868,
+      "sha256": "f89fbe8a0a9cc92a1cabff95a8ad514becffd3499663cb63f696e23db7ab1fb9"
+    },
+    {
+      "ruta": "salidas/fase_2/cambios_semanales.csv",
+      "bytes": 11616,
+      "sha256": "dc0e8e47e8c089e4969a8aaae107675b379f5a3b6a2368e89472871aa9819b59"
+    },
+    {
+      "ruta": "salidas/fase_2/controles_simulacion.csv",
+      "bytes": 1759,
+      "sha256": "ffaa508e6ee92666f40fdb990f2e90ce9dadb0ed0b5ac86f55970a8ff1ba363b"
+    },
+    {
+      "ruta": "salidas/fase_2/costos_anuales.csv",
+      "bytes": 242980,
+      "sha256": "260682311f7c48547097203ffe40abe23690b5dd814fd1a3c02a34ef714c1d68"
+    },
+    {
+      "ruta": "salidas/fase_2/estadisticas_cambios.csv",
+      "bytes": 250,
+      "sha256": "18ca9594617e14e533e4413214ed8f6dc439236f9a24675ca3328696c9ea1d02"
+    },
+    {
+      "ruta": "salidas/fase_2/metricas_simulacion.csv",
+      "bytes": 424,
+      "sha256": "88a59704cc51d441fe3f9a388a234598be9285464fbb05d94b3b1228591dfd0e"
+    },
+    {
+      "ruta": "salidas/fase_2/muestra_escenarios.csv",
+      "bytes": 375,
+      "sha256": "370cd504aa09e7a3e12be773a76cec1ee08746688efe8b07630651c2f7f35972"
+    },
+    {
+      "ruta": "salidas/fase_2/recalculos_independientes.csv",
+      "bytes": 264,
+      "sha256": "ecd7caf42a474bd10198e54a25bdd5a131270f48f03e190fd4c39411b2696f26"
+    },
+    {
+      "ruta": "salidas/fase_2/resumen_simulacion.json",
+      "bytes": 1887,
+      "sha256": "1e96ddcef92107c491dd08542c42f67163e756c9cf23575a5cf427f418bc4da7"
+    },
+    {
+      "ruta": "salidas/fase_2/serie_combustible.sql",
+      "bytes": 334,
+      "sha256": "258ddbed3f75f978ca09ee975f9563abace14d34bec74cbf76a6db90c84035b1"
+    },
+    {
+      "ruta": "salidas/fase_2/serie_combustible_semanal.csv",
+      "bytes": 7059,
+      "sha256": "4df19e9fdfe0bd644a0b04e403e2f2e3c7843d4399c5c46bede56a804e0dece1"
+    },
+    {
+      "ruta": "salidas/fase_2/trayectorias_combustible.npz",
+      "bytes": 4526013,
+      "sha256": "9bfcace53bde8a26b2a5e4cede579631198487e3e1e2781d220eb8d6bd947240"
+    },
+    {
+      "ruta": "salidas/fase_3/controles_graficos.csv",
+      "bytes": 2009,
+      "sha256": "c5942af691706b36eb24e193465c909620a0b216c7cbe64d7983e41f0b7466e0"
+    },
+    {
+      "ruta": "salidas/fase_3/frecuencias_histograma.csv",
+      "bytes": 2082,
+      "sha256": "574058dfeb88529d2a3008e6b78a0a2a30db38ef9cf9602e4b6e2e4195d69554"
+    },
+    {
+      "ruta": "salidas/fase_3/resumen_graficos.json",
+      "bytes": 1794,
+      "sha256": "8d46857ccce5174a1371240ff384c02fb041eb6d24d982648496bfb05d3c7185"
+    }
+  ]
+}

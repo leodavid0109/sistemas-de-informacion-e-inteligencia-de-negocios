@@ -1,0 +1,61 @@
+{
+  "pregunta": 2,
+  "respuesta_estudiante": "Estaría sumando los precios de los 10.000 escenarios para cada semana, obteniendo 52 valores, en lugar del total de las 52 semanas por escenario. ¿Es correcto?",
+  "evaluacion": "Correcta",
+  "forma_precios": [
+    10000,
+    52
+  ],
+  "forma_suma_axis0": [
+    52
+  ],
+  "forma_suma_axis1": [
+    10000
+  ],
+  "primera_columna_contrastada_por_bucle": true,
+  "prueba": "Solo lectura y cálculo en memoria después de recibir la respuesta; sin cambiar el modelo.",
+  "archivos_oficiales_sin_cambios": true,
+  "sha256_oficiales": {
+    "bi.db": "891d289468b2c8435692a6a1349b9a74818a56c164ffe861f21162cc9de1c240",
+    "U4_sales_forecasting_train.csv": "4a95fb9cde1ad7239b52065d2ce578a057a407ef3c49ab2a95bae4253df8ba88",
+    "Unidad_5.ipynb": "3e44f18d77053bd702ffe2fca163201ccced1ccf9d3cbae797d997730af1d502",
+    "salidas\\fase_0\\calidad_columnas.csv": "b02420cc925058c857b47c83fb2e07620c24d3da39ff13c200e87bf47f694a21",
+    "salidas\\fase_0\\controles.csv": "51e590f31f280769f6a991e3bb1249cfe6fd01a6f9acf1815ae4ff01f47138cb",
+    "salidas\\fase_0\\ejemplos_fechas.csv": "78c2517114cb7045d4bc3c81cd6a7949fadcaf2628ebac45f99936f76ebe484f",
+    "salidas\\fase_0\\faltantes_por_ano.csv": "399f67851f60194b26260fbd2b62a24a727290b14b7e46fbf8090a2df5f6d08f",
+    "salidas\\fase_0\\faltantes_por_mes.csv": "6c695d93f86debc5029e16a26b603c90d34e0b6d2c541a58dff82f04269e7b90",
+    "salidas\\fase_0\\faltantes_por_tienda.csv": "4dd8a5278712cce98adcee1e418c1e3ee29fa1812b18d1b426ec007cedcdc203",
+    "salidas\\fase_0\\resumen_fase_0.json": "73222bf5a81a2b11d7952485fb5608bbed61b3b900bf99470e2fb310dbeb8e88",
+    "salidas\\fase_0\\tipos_preparados.csv": "2c9048202c1fb4da720798c82c9fc922bab535beb28df6c0bd340cef92e31ee9",
+    "salidas\\fase_0\\variacion_faltantes_tiendas.csv": "d5563aa67676d51ef62ed294ef939117a535b893ef0a26a5a4c3520dd8a6b1e8",
+    "salidas\\fase_0\\ventanas_faltantes.csv": "6faac7b7ba863f4ad354633b6d66c62a112435211fcf4583ba8f9c562406fcdf",
+    "salidas\\fase_1\\agregacion_mensual.sql": "1a42dd352fd2be07d1ecfb8361f36b170ab457199c2c7e39dd92478117b0d0c1",
+    "salidas\\fase_1\\agregados_mensuales_cobertura.csv": "2b6d15e6b7ddd53c2b1c455d145a0095989ce3d2ebf8b1b37a4963869eeed99f",
+    "salidas\\fase_1\\clasificacion_medidas.csv": "9e0928ff89809bc1f3c8c658a8b9d2d4fcc550930910351f149d5ba2f20f089f",
+    "salidas\\fase_1\\controles.sql": "9479d56e04ff36f6c94e0ab6d85daa7cd905d6c37987a870fc096241ab04ad8b",
+    "salidas\\fase_1\\controles_modelo.csv": "ef447d07413329bb13069aae7088309a652ba7403b3448c67cbd52329c149fad",
+    "salidas\\fase_1\\ejemplos_cobertura.csv": "f4866a95840f3c60a004c2dd20f6af5b9d36c1d5130e0ba4dbf22b61d60ededf",
+    "salidas\\fase_1\\fidelidad_medidas.csv": "35c69255a9a855ca3355b29a3ef75917544aa2afdda4a05109a5174b0dc63253",
+    "salidas\\fase_1\\modelo_estrella.sql": "e1876a77d5f2fbc228b0891d1f384d3e8d4f097f11d34fe3df23899ed8882a97",
+    "salidas\\fase_1\\muestra_calendario.csv": "d4e121d64988fc7ba99d5ae06b3d4ea67c0e40f1b5a454e89a6110ad607fcf35",
+    "salidas\\fase_1\\muestra_hechos_contexto.csv": "5e1a7241598f89c7b358ae4abaa9b4dd814e6cc3191105790c8db99454a4566e",
+    "salidas\\fase_1\\muestra_tiendas.csv": "04a54a009b873393b853f6417e9d1ee0ce06271ea1fc7ace22847f09c19b461a",
+    "salidas\\fase_1\\resumen_fase_1.json": "f89fbe8a0a9cc92a1cabff95a8ad514becffd3499663cb63f696e23db7ab1fb9",
+    "salidas\\fase_2\\cambios_semanales.csv": "dc0e8e47e8c089e4969a8aaae107675b379f5a3b6a2368e89472871aa9819b59",
+    "salidas\\fase_2\\controles_simulacion.csv": "ffaa508e6ee92666f40fdb990f2e90ce9dadb0ed0b5ac86f55970a8ff1ba363b",
+    "salidas\\fase_2\\costos_anuales.csv": "260682311f7c48547097203ffe40abe23690b5dd814fd1a3c02a34ef714c1d68",
+    "salidas\\fase_2\\estadisticas_cambios.csv": "18ca9594617e14e533e4413214ed8f6dc439236f9a24675ca3328696c9ea1d02",
+    "salidas\\fase_2\\metricas_simulacion.csv": "88a59704cc51d441fe3f9a388a234598be9285464fbb05d94b3b1228591dfd0e",
+    "salidas\\fase_2\\muestra_escenarios.csv": "370cd504aa09e7a3e12be773a76cec1ee08746688efe8b07630651c2f7f35972",
+    "salidas\\fase_2\\recalculos_independientes.csv": "ecd7caf42a474bd10198e54a25bdd5a131270f48f03e190fd4c39411b2696f26",
+    "salidas\\fase_2\\resumen_simulacion.json": "1e96ddcef92107c491dd08542c42f67163e756c9cf23575a5cf427f418bc4da7",
+    "salidas\\fase_2\\serie_combustible.sql": "258ddbed3f75f978ca09ee975f9563abace14d34bec74cbf76a6db90c84035b1",
+    "salidas\\fase_2\\serie_combustible_semanal.csv": "4df19e9fdfe0bd644a0b04e403e2f2e3c7843d4399c5c46bede56a804e0dece1",
+    "salidas\\fase_2\\trayectorias_combustible.npz": "9bfcace53bde8a26b2a5e4cede579631198487e3e1e2781d220eb8d6bd947240",
+    "salidas\\fase_3\\controles_graficos.csv": "c5942af691706b36eb24e193465c909620a0b216c7cbe64d7983e41f0b7466e0",
+    "salidas\\fase_3\\frecuencias_histograma.csv": "574058dfeb88529d2a3008e6b78a0a2a30db38ef9cf9602e4b6e2e4195d69554",
+    "salidas\\fase_3\\resumen_graficos.json": "8d46857ccce5174a1371240ff384c02fb041eb6d24d982648496bfb05d3c7185",
+    "graficos\\01_evolucion_combustible.png": "871a3bbd7595f8f0829727e310ef8722997904963e5791aa2ee1181beec5aefc",
+    "graficos\\02_riesgo_presupuesto.png": "f15df4a45e8f1140712dda5b0ab65da346739be74d47d93fdeaf7d4cb7868743"
+  }
+}

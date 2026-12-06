@@ -1,0 +1,42 @@
+﻿Control,Observado,Esperado,Cumple
+Puntos históricos,182,182,True
+Tiendas por semana,True,True,True
+Fechas ordenadas sin duplicación,True,True,True
+Precios iguales a Fase 2,True,True,True
+Escenarios completos,10000,10000,True
+Costos iguales a Fase 2,True,True,True
+Presupuesto ingenuo conservado,9709555.555555556,9709555.555555556,True
+Recomendación conservada,10999100.0,10999100.0,True
+Riesgo ingenuo conservado,0.7941,0.7941,True
+Cobertura conservada,0.9,0.9,True
+Línea conserva 182 puntos,182,182,True
+Valores trazados coinciden con fuente,True,True,True
+Fechas trazadas coinciden con fuente,True,True,True
+Línea desde cero,0.0,0.0,True
+Línea sin leyenda,True,True,True
+Intervalos del histograma,40,40,True
+Escenarios representados en histograma,10000,10000,True
+Intervalos de igual ancho,True,True,True
+Rango completo de costos,True,True,True
+Alturas corresponden a frecuencias,True,True,True
+Frecuencias desde cero,0.0,0.0,True
+Referencia ingenua correcta,True,True,True
+Referencia recomendada correcta,True,True,True
+Histograma sin leyenda,True,True,True
+Factor geométrico del histograma cercano a 1,True,True,True
+Línea: bordes superior/derecho ocultos,True,True,True
+Línea: sin cuadrícula,True,True,True
+Línea: ejes lineales,True,True,True
+Línea: etiquetas principales >=14 puntos,True,True,True
+Histograma: bordes superior/derecho ocultos,True,True,True
+Histograma: sin cuadrícula,True,True,True
+Histograma: ejes lineales,True,True,True
+Histograma: etiquetas principales >=14 puntos,True,True,True
+Color de línea corporativo,#1F4E79,#1F4E79,True
+Color de referencia de acento,#D97706,#D97706,True
+Fuente conservada: U4_sales_forecasting_train.csv,True,True,True
+Fuente conservada: bi.db,True,True,True
+Fuente conservada: serie_combustible_semanal.csv,True,True,True
+Fuente conservada: costos_anuales.csv,True,True,True
+Fuente conservada: resumen_simulacion.json,True,True,True
+Fuente conservada: trayectorias_combustible.npz,True,True,True

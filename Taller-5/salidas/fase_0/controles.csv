@@ -1,0 +1,15 @@
+﻿Control,Observado,Esperado,Cumple
+Filas,8190,8190,True
+Columnas,12,12,True
+Tiendas distintas,45,45,True
+Semanas distintas,182,182,True
+Primera fecha,2010-02-05,2010-02-05,True
+Última fecha,2013-07-26,2013-07-26,True
+Filas con día distinto a viernes,0,0,True
+Duplicados adicionales tienda-fecha,0,0,True
+Saltos entre semanas distintos de 7 días,0,0,True
+Tiendas sin las 182 semanas,0,0,True
+Fechas con festivo contradictorio,0,0,True
+Filas perdidas durante la preparación,0,0,True
+Faltantes en Store o Date,0,0,True
+Códigos de tienda diferentes de 1 a 45,0,0,True

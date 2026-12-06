@@ -1,0 +1,39 @@
+{
+  "resultado": "Controles satisfactorios",
+  "repeticion_png_identicos": true,
+  "fuentes_conservadas": true,
+  "celdas_codigo_ejecutadas": 45,
+  "segundos_ultima_ejecucion": 3.137,
+  "imagenes_embebidas_en_notebook": 2,
+  "pixeles_por_imagen": [
+    2048,
+    768
+  ],
+  "histograma_verificado_sin_numpy": 10000,
+  "intervalos": 40,
+  "revision_textos": [
+    {
+      "grafico": "01_evolucion_combustible.png",
+      "textos_revisados": 15,
+      "textos_cortados": 0,
+      "superposiciones": 0
+    },
+    {
+      "grafico": "02_riesgo_presupuesto.png",
+      "textos_revisados": 18,
+      "textos_cortados": 0,
+      "superposiciones": 0
+    }
+  ],
+  "controles_fase3": 41,
+  "factor_geometrico_histograma": 1.0000000000000244,
+  "hashes_png": {
+    "01_evolucion_combustible.png": "871a3bbd7595f8f0829727e310ef8722997904963e5791aa2ee1181beec5aefc",
+    "02_riesgo_presupuesto.png": "f15df4a45e8f1140712dda5b0ab65da346739be74d47d93fdeaf7d4cb7868743"
+  },
+  "controles_fases_anteriores_cumplen": true,
+  "errores_advertencias": 0,
+  "revision_visual_asistente": "PNG completos y vista conjunta 1024x768 inspeccionados; contraste de referencia ingenua mejorado.",
+  "verificacion_personal_estudiante": "Pendiente",
+  "fase4_iniciada": false
+}

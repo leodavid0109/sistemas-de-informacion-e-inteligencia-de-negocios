@@ -1,0 +1,6 @@
+# Cálculo de Fases 0, 1, 2 y 3 y kernel para Jupyter/VS Code.
+# SQLite se utiliza mediante sqlite3, incluido en Python.
+pandas>=2.2,<4
+numpy>=1.26,<3
+ipykernel>=6,<8
+matplotlib==3.11.2

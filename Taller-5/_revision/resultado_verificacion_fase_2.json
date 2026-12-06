@@ -1,0 +1,23 @@
+{
+  "resultado": "Controles satisfactorios",
+  "segunda_ejecucion": {
+    "celdas_ejecutadas": 39,
+    "segundos": 2.012,
+    "fallos": []
+  },
+  "arrays_y_resumen_identicos": true,
+  "serie_contrastada_con_csv_decimal": 182,
+  "cambios_contrastados": 181,
+  "trayectorias_recalculadas_por_bucles_desde_csv": 10000,
+  "precios_semanales_contrastados": 520000,
+  "max_error_precio_USD_galon": 1.9539925233402755e-14,
+  "max_error_costo_USD": 2.9802322387695312e-08,
+  "percentiles_y_probabilidades_verificados_independientemente": true,
+  "controles_fases_anteriores_cumplen": true,
+  "originales_y_base_sin_cambios": true,
+  "celdas_codigo_ejecutadas": 39,
+  "errores_advertencias": 0,
+  "kernel_jupyter_probado": false,
+  "colab_autenticado_probado": false,
+  "fase3_iniciada": false
+}

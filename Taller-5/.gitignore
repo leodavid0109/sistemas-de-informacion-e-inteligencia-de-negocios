@@ -1,0 +1,11 @@
+_revision/dependencias/
+_revision/cache_matplotlib/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+entrega/
+*.tmp

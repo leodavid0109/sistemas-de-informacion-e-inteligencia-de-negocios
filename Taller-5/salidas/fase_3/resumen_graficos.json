@@ -1,0 +1,50 @@
+{
+  "fase": 3,
+  "graficos": [
+    "graficos\\01_evolucion_combustible.png",
+    "graficos\\02_riesgo_presupuesto.png"
+  ],
+  "elegidos": [
+    "Evolución del combustible: líneas",
+    "Distribución de costo anual: histograma"
+  ],
+  "descartados": [
+    "Relación CPI-desempleo",
+    "Cinco tiendas con mayor desempleo"
+  ],
+  "matplotlib": "3.11.2",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "backend": "Agg",
+  "color_base": "#1F4E79",
+  "color_acento": "#D97706",
+  "tamano_pulgadas": [
+    12.8,
+    4.8
+  ],
+  "dpi": 160,
+  "pixeles_por_imagen": [
+    2048,
+    768
+  ],
+  "ancho_presentacion_notebook": 1024,
+  "intervalos_histograma": 40,
+  "puntos_linea": 182,
+  "escenarios_histograma": 10000,
+  "presupuesto_ingenuo_USD": 9709555.555555556,
+  "presupuesto_recomendado_USD": 10999100.0,
+  "riesgo_ingenuo": 0.7941,
+  "cobertura_recomendado": 0.9,
+  "factor_mentira_geometrico_histograma": 1.0000000000000244,
+  "controles_cumplidos": 41,
+  "controles_totales": 41,
+  "huellas_fuente": {
+    "U4_sales_forecasting_train.csv": "4a95fb9cde1ad7239b52065d2ce578a057a407ef3c49ab2a95bae4253df8ba88",
+    "bi.db": "891d289468b2c8435692a6a1349b9a74818a56c164ffe861f21162cc9de1c240",
+    "salidas\\fase_2\\serie_combustible_semanal.csv": "4df19e9fdfe0bd644a0b04e403e2f2e3c7843d4399c5c46bede56a804e0dece1",
+    "salidas\\fase_2\\costos_anuales.csv": "260682311f7c48547097203ffe40abe23690b5dd814fd1a3c02a34ef714c1d68",
+    "salidas\\fase_2\\resumen_simulacion.json": "1e96ddcef92107c491dd08542c42f67163e756c9cf23575a5cf427f418bc4da7",
+    "salidas\\fase_2\\trayectorias_combustible.npz": "9bfcace53bde8a26b2a5e4cede579631198487e3e1e2781d220eb8d6bd947240"
+  },
+  "verificacion_personal_fase3": "Pendiente del estudiante; Fase 4 no iniciada."
+}

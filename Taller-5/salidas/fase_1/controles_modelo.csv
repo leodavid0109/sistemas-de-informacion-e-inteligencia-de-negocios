@@ -1,0 +1,19 @@
+﻿Control,Observado,Esperado,Cumple
+Filas Dim_Calendario,182,182,True
+Filas Dim_Tienda,45,45,True
+Filas Fact_Macro_Tienda,8190,8190,True
+Hechos sin tienda,0,0,True
+Hechos sin calendario,0,0,True
+Grupos duplicados tienda-fecha,0,0,True
+Hechos fuera de vigencia,0,0,True
+Tiendas sin una única versión actual,0,0,True
+Vigencias inválidas,0,0,True
+Pares de versiones solapadas,0,0,True
+Tiendas con cobertura distinta de 182 semanas,0,0,True
+Claves de fecha inconsistentes,0,0,True
+Incumplimientos de claves externas,0,0,True
+Integridad interna de SQLite,ok,ok,True
+Observaciones sin correspondencia con el CSV,0,0,True
+Diferencias en patrones de nulos,0,0,True
+Diferencias en medidas conocidas,0,0,True
+Diferencias en festivos,0,0,True

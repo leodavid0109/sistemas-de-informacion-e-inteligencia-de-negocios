@@ -1,0 +1,14 @@
+{
+  "resultado": "Correcto",
+  "celdas_codigo": 45,
+  "celdas_totales": 118,
+  "segundos": 4.559,
+  "errores": 0,
+  "metricas_y_arrays_identicos": true,
+  "graficos_identicos": true,
+  "imagenes_de_resultados": 2,
+  "capturas_adjuntas": 3,
+  "metodo": "Proceso Python nuevo, copia aislada y bibliotecas del entorno previamente preparadas; no interfaz Jupyter.",
+  "fuente": "C:\\Users\\david\\Documents\\UNAL\\Semestre 2026-02\\FSIIN 202602\\Taller 5\\entrega\\Taller_5",
+  "copia": "C:\\Users\\david\\Documents\\UNAL\\Semestre 2026-02\\FSIIN 202602\\_publicacion_taller5\\verificacion_ejecucion"
+}

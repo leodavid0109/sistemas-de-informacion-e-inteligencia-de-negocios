@@ -1,0 +1,31 @@
+﻿Control,Observado,Esperado,Cumple
+Escenarios al menos 10.000,True,True,True
+Horizonte requerido,52,52,True
+Consumo de la flota requerido,50000.0,50000.0,True
+Fechas semanales históricas,182,182,True
+Semanas sin 45 filas/precios/tiendas,0,0,True
+Saltos históricos distintos de 7 días,0,0,True
+Precios históricos positivos y finitos,True,True,True
+Primera fecha histórica,2010-02-05,2010-02-05,True
+Última fecha histórica,2013-07-26,2013-07-26,True
+Fechas iguales a las del CSV,True,True,True
+Precios semanales iguales al CSV (tolerancia 1e-12),True,True,True
+Cambios históricos,181,181,True
+Cambios finitos y mayores que -100 %,True,True,True
+Escenarios generados,10000,10000,True
+Semanas futuras por escenario,52,52,True
+Costos anuales generados,10000,10000,True
+Índices pertenecen al histórico,True,True,True
+Precios simulados positivos y finitos,True,True,True
+Costos positivos y finitos,True,True,True
+Percentiles ordenados,True,True,True
+"Probabilidades en [0,1]",True,True,True
+Cobertura empírica recomendada al menos 90 %,True,True,True
+Redondeo hacia arriba menor a un dólar,True,True,True
+Tres trayectorias verificadas por bucle (tolerancia 1e-6 US$),True,True,True
+Cambios cero reproducen el presupuesto ingenuo,True,True,True
+Repetición exacta de índices,True,True,True
+Repetición exacta de precios,True,True,True
+Repetición exacta de costos,True,True,True
+Base SQLite sin cambios durante la simulación,891d289468b2c8435692a6a1349b9a74818a56c164ffe861f21162cc9de1c240,891d289468b2c8435692a6a1349b9a74818a56c164ffe861f21162cc9de1c240,True
+CSV original sin cambios,4a95fb9cde1ad7239b52065d2ce578a057a407ef3c49ab2a95bae4253df8ba88,4a95fb9cde1ad7239b52065d2ce578a057a407ef3c49ab2a95bae4253df8ba88,True

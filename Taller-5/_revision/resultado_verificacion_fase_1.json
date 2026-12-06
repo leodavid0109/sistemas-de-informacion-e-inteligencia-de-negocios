@@ -1,0 +1,34 @@
+{
+  "resultado": "Controles satisfactorios",
+  "repeticion_desde_carpeta_taller": {
+    "celdas_ejecutadas": 28,
+    "segundos": 1.619,
+    "fallos": []
+  },
+  "contenido_y_resumen_identicos_tras_repetir": true,
+  "filas_hechos_comparadas_con_csv": 8190,
+  "valores_conocidos_comparados": 49670,
+  "nulos_comparados": 24040,
+  "resumenes_mensuales_decimales_comparados": 17010,
+  "restricciones_probadas_en_copias": {
+    "Clave externa inexistente rechazada": true,
+    "Grano duplicado rechazado": true,
+    "Clave de hecho nula rechazada": true,
+    "Vigencia invertida rechazada": true,
+    "Vigencia superpuesta rechazada al insertar": true,
+    "Clave de calendario contradictoria rechazada": true,
+    "Dos versiones no superpuestas aceptadas en copia": true,
+    "Vigencia superpuesta rechazada al actualizar": true,
+    "Consulta temporal detecta hechos sin reasignar al cambiar vigencia en copia": true
+  },
+  "firma_logica_base": "d245233b6ef7e76da79a7287bd529775047e0d11e332a725e92f3b353dc9600b",
+  "archivos_originales_sin_cambios": {
+    "U4_sales_forecasting_train.csv": "4a95fb9cde1ad7239b52065d2ce578a057a407ef3c49ab2a95bae4253df8ba88",
+    "Unidad_5.ipynb": "3e44f18d77053bd702ffe2fca163201ccced1ccf9d3cbae797d997730af1d502"
+  },
+  "celdas_codigo_ejecutadas": 28,
+  "errores_advertencias": 0,
+  "kernel_jupyter_probado": false,
+  "colab_autenticado_probado": false,
+  "fase2_iniciada": false
+}

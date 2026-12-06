@@ -1,0 +1,10 @@
+﻿Medida,Tipo,Regla mensual
+Temperature,No aditiva,AVG de valores conocidos
+Fuel_Price,No aditiva,AVG de valores conocidos
+CPI,No aditiva,AVG de valores conocidos
+Unemployment,No aditiva,AVG de valores conocidos
+MarkDown1,Aditiva (según la actividad),SUM por categoría
+MarkDown2,Aditiva (según la actividad),SUM por categoría
+MarkDown3,Aditiva (según la actividad),SUM por categoría
+MarkDown4,Aditiva (según la actividad),SUM por categoría
+MarkDown5,Aditiva (según la actividad),SUM por categoría

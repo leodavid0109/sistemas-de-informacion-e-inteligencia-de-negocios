@@ -1,0 +1,22 @@
+{
+  "fase": 1,
+  "base": "bi.db",
+  "motor": "SQLite",
+  "version_sqlite": "3.53.1",
+  "grano": "Una tienda en una semana",
+  "dim_calendario": 182,
+  "dim_tienda": 45,
+  "hechos": 8190,
+  "controles_cumplidos": 18,
+  "controles_totales": 18,
+  "diferencias_medidas": 0,
+  "diferencias_patrones_nulos": 0,
+  "agregados_mensuales_verificados": 17010,
+  "agregados_sin_datos": 5189,
+  "agregados_parciales": 926,
+  "sha256_csv_original": "4a95fb9cde1ad7239b52065d2ce578a057a407ef3c49ab2a95bae4253df8ba88",
+  "fuente_sin_modificaciones": true,
+  "politica_nulos": "Conservar todos los nulos; sin imputación. MarkDown intacto.",
+  "scd2": "Estructura preparada; 45 versiones iniciales reales; ejemplo hipotético separado.",
+  "verificacion_personal_fase1": "Tablas y conteos verificados en VS Code; Fase 1 cerrada por el estudiante el 06/12/2026."
+}

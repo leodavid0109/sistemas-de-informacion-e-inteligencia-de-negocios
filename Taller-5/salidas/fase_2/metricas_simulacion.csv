@@ -1,0 +1,11 @@
+﻿Indicador,Valor,Unidad
+Presupuesto ingenuo,9709555.555555556,US$
+Costo anual promedio,10206205.350498026,US$
+P5,9270852.671157802,US$
+P50 / mediana,10170267.936721478,US$
+P90,10999099.901396723,US$
+P95,11264038.276345829,US$
+Presupuesto recomendado,10999100.0,US$
+Probabilidad de superar el presupuesto ingenuo,79.41,%
+Cobertura del presupuesto recomendado,90.0,%
+Probabilidad de superar el recomendado,10.0,%

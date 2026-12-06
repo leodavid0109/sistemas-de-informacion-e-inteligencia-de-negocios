@@ -1,0 +1,7 @@
+﻿Store,Mes,Medida,Regla,Semanas_esperadas,Valores_validos,Cobertura_pct,Valor_mensual,Estado
+1,2013-06,CPI,AVG,4,0,0.0,,Sin datos
+1,2013-06,Unemployment,AVG,4,0,0.0,,Sin datos
+1,2010-03,MarkDown1,SUM,4,0,0.0,,Sin datos
+1,2011-11,MarkDown1,SUM,4,3,75.0,16867.329999999998,Parcial
+1,2011-11,MarkDown2,SUM,4,3,75.0,6468.06,Parcial
+1,2011-11,MarkDown3,SUM,4,3,75.0,56072.560000000005,Parcial

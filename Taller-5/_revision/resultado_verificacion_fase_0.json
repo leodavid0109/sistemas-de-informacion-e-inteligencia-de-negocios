@@ -1,0 +1,20 @@
+{
+  "resultado": "Controles satisfactorios",
+  "ejecucion_segunda_carpeta": {
+    "celdas_ejecutadas": 16,
+    "segundos": 0.968,
+    "fallos": []
+  },
+  "resultados_identicos_desde_carpeta_superior_y_taller": true,
+  "conteos_fechas_nulos_contrastados_con_csv_sin_pandas": true,
+  "totales_mensuales_reconciliados": true,
+  "originales_sin_modificaciones": {
+    "U4_sales_forecasting_train.csv": "4a95fb9cde1ad7239b52065d2ce578a057a407ef3c49ab2a95bae4253df8ba88",
+    "Unidad_5.ipynb": "3e44f18d77053bd702ffe2fca163201ccced1ccf9d3cbae797d997730af1d502"
+  },
+  "notebook_v4_celdas_codigo": 16,
+  "errores_o_advertencias_guardadas": 0,
+  "ruta_manual_inexistente_rechazada": true,
+  "colab_autenticado_probado": false,
+  "kernel_jupyter_probado": false
+}

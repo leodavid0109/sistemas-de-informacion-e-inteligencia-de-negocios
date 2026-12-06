@@ -1,7 +1,46 @@
 # Sistemas de Información e Inteligencia de Negocios
 
-Repositorio de trabajos de la materia. La primera aplicación corresponde al
-Taller 6: tableros de control y storytelling con datos de transición energética.
+Repositorio de trabajos de la materia. Incluye el Taller 5 de modelado dimensional,
+simulación y decisión de presupuesto, y el Taller 6 de tableros y storytelling
+con datos de transición energética.
+
+## Taller 5 — Modelo estrella y presupuesto de combustible
+
+**Informe reproducible:** [Taller_5.ipynb](Taller-5/Taller_5.ipynb). El estudiante comunicó
+autorización para entregar este notebook en reemplazo del PDF del informe.
+Las Fases 0–5 de preparación están cerradas; las respuestas individuales,
+el enlace de Drive, la exportación final del chat y la entrega mantienen su estado
+en [pendientes_entrega.md](Taller-5/pendientes_entrega.md).
+
+El taller construye un modelo estrella real en SQLite: 182 fechas, 45 versiones
+iniciales de tienda y 8.190 hechos. Simula 10.000 escenarios de 52 semanas con
+semilla 20261206 y consumo semanal de 50.000 galones para toda la flota.
+Recomienda **US$10.999.100**, con cobertura del 90 % dentro de la simulación;
+la cobertura está condicionada a sus supuestos y no garantiza el gasto real.
+
+La carpeta contiene el CSV original, `bi.db`, el cuaderno de apoyo original,
+salidas y consultas SQL, trayectorias, los dos gráficos, tres capturas de aprobación,
+planes, bitácora, registro del chat y referencias del módulo. El notebook conserva
+sus resultados y las imágenes embebidas. No se distribuyen bibliotecas instaladas
+o cachés.
+
+**Instrucciones completas:** [README del Taller 5](Taller-5/README.md) y
+[contenido de entrega](Taller-5/CONTENIDO_ENTREGA.md).
+
+Para ejecutarlo, usar un entorno separado del tablero del Taller 6:
+
+```bash
+cd Taller-5
+python -m pip install -r requirements.txt
+```
+
+Abrir `Taller_5.ipynb` en VS Code con Jupyter, o en Jupyter con ese entorno como
+kernel. Mantener `MODO_CARGA = "local"`, el CSV junto al notebook y esta carpeta
+como directorio de trabajo; ejecutar las celdas en orden. El README describe
+también Colab/Drive, la reconstrucción protegida de SQLite y las comprobaciones.
+El repositorio es una copia del proyecto; no acredita por sí solo entrega en Moodle
+ni acceso a la carpeta de Drive. La exportación real del chat se añadirá al final
+como anexo complementario.
 
 ## Taller 6
 
@@ -25,6 +64,7 @@ Los segmentos de consumo se estiman a partir del total y su participación.
 
 ## Estructura
 
+- `Taller-5/`: informe, datos, base SQLite, resultados, evidencias y documentación del Taller 5.
 - `Taller-6/entrega/`: archivo final para subir a la plataforma de la materia.
 - `Taller-6/Unidad_6.ipynb`: cuaderno de trabajo completo, con el pitch de práctica.
 - `Taller-6/estado_entrega.json`: huellas de los archivos y alcance de la revisión.
@@ -39,7 +79,7 @@ Las evidencias derivan del archivo `U1_owid_energy_data.csv` suministrado por
 el curso. El manifiesto registra su SHA-256 y las huellas de las evidencias.
 Las figuras conservan los mismos datos, escalas y tooltips del cuaderno.
 
-## Ejecutar localmente
+## Ejecutar localmente el tablero del Taller 6
 
 Usar Python 3.12 y, desde la raíz del repositorio, ejecutar:
 
