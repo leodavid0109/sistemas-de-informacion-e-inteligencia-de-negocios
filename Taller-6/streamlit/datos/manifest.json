@@ -1,0 +1,18 @@
+{
+  "anio": 2024,
+  "inicio_historico": 2014,
+  "universo_tactico": 79,
+  "sha256_csv": "62e17d3b0c1395ceab7b68873e3b066358cedf2956da1116bb9ddb16ad6fca34",
+  "archivos": {
+    "panorama_2024.plotly.json": "a50ec6abc324b2fe1b9cd66ca1e2a7001eacc6437f433c419935e22f6f77541e",
+    "historico_candidatos.plotly.json": "2c316f574d62b60618dd7c760f39ce99ca2442e727f0abe34a2c4382fc2f568a",
+    "top10_2024.csv": "7f8f52412027a07149074a2da5ee21e94171076f918c84440e4b9ec9126e1cba",
+    "candidatos_seleccionados.csv": "cc979e3f319b704256b3406a81a88a8afbfb8f04b2e7e8fb8a3a2bd65d88d07b",
+    "historico_candidatos.csv": "76d52b64f42f1f384148e4ac00ff49651696b8170fb03cff8930822117f5a2fa"
+  },
+  "veredicto": "**Recomiendo ubicar los dos megacentros de distribución en Dinamarca y Finlandia\ny orientar hacia esos países la inversión total de 500 millones de dólares.**\nDinamarca encabeza el avance renovable de nuestros tres candidatos: aumenta\n16,417 puntos porcentuales entre 2014 y 2024 y alcanza 41,722 % de participación\nrenovable en energía primaria. Finlandia aumenta 14,699 puntos y llega a\n38,894 %. El gráfico histórico respalda ambas trayectorias: en 2024 generan,\nrespectivamente, 24,31 y 21,04 TWh de electricidad solar y eólica combinadas.\nLituania mejora 15,529 puntos, pero alcanza 23,414 % renovable y 4,72 TWh en\nesas dos tecnologías. Por eso, para la elección final priorizo el avance\nacompañado de un mayor nivel renovable y volumen de generación.",
+  "paises_recomendados": [
+    "Denmark",
+    "Finland"
+  ]
+}

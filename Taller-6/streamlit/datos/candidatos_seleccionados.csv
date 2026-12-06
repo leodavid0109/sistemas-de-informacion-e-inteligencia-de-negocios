@@ -1,0 +1,4 @@
+﻿country,primary_energy_consumption,renovable_2024_pct,fosil_2024_pct,solar_2024_twh,eolica_2024_twh,renovable_2014_pct,solar_2014_twh,eolica_2014_twh,cambio_renovable_pp,anios_solar_eolica_completos,faltantes_solar_eolica,elegible,pais
+Denmark,196.253,41.722,58.278,3.78,20.53,25.305,0.6,13.08,16.417,11,0,True,Dinamarca
+Lithuania,73.366,23.414,76.586,1.4,3.32,7.885,0.07,0.64,15.529000000000002,11,0,True,Lituania
+Finland,334.594,38.894,36.773,0.94,20.1,24.195,0.01,1.11,14.698999999999998,11,0,True,Finlandia
