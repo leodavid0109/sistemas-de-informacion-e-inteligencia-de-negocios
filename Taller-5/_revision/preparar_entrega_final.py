@@ -120,6 +120,7 @@ def actualizar_documentos():
 
 
 def preparar_fuentes():
+    chat_exportado = (BASE / 'anexos/chat_taller5.md').is_file() and (BASE / 'anexos/chat_taller5.json').is_file()
     referencias = BASE / 'referencias'
     referencias.mkdir(exist_ok=True)
     origen = WORKSPACE / 'Modulo5_SistemasInformacion_v3.pdf'
@@ -143,17 +144,36 @@ def preparar_fuentes():
         '`preparar_entrega_final.py` es una utilidad de organización del espacio de trabajo original, '
         'no un requisito para ejecutar el análisis en la copia descargada.\n\n'
         'Se distribuyen fuentes y resultados de revisión, sin paquetes instalados, cachés o archivos temporales.\n')
-    write(BASE / 'anexos' / 'README.md',
+    if chat_exportado:
+        exportacion = json.loads((BASE / 'anexos/chat_taller5.json').read_text(encoding='utf-8'))
+        anexo_readme = (
+            '# Anexo — Exportación del chat\n\n'
+            '[Transcripción legible en Markdown](chat_taller5.md) · [Datos estructurados en JSON](chat_taller5.json).\n\n'
+            f"Se exportaron {exportacion['completitud']['mensajes']} mensajes en {exportacion['completitud']['turnos']} turnos "
+            f"del chat «{exportacion['titulo']}». Corte: {exportacion['fecha_corte_utc']}. "
+            'Proceden de la lectura de mensajes de la aplicación, con paginación agotada; no se reconstruyeron desde la bitácora.\n\n'
+            'Incluyen mensajes del estudiante, comentarios y respuestas de Codex y referencias a las tres capturas '
+            'aportadas. No se exportan llamadas de herramientas, comandos ni elementos de razonamiento. '
+            'Los mensajes posteriores al corte y la respuesta final de esta operación no están incluidos.\n\n'
+            'Las rutas y enlaces dentro de los mensajes se conservan como aparecían en su momento y pueden apuntar '
+            'a versiones locales anteriores. Para abrir la versión vigente del proyecto, usar el README principal.\n\n'
+            '`registro_chat.md` continúa siendo la síntesis de seguimiento con modelo, tiempos y decisiones. '
+            'Esta transcripción y el JSON son el anexo complementario, sin reemplazar las capturas o la bitácora. '
+            'Los archivos se incluyen en el manifiesto y el ZIP; no completan las respuestas individuales de comprensión.\n'
+        )
+    else:
+        anexo_readme = (
         '# Anexo del chat — pendiente para el último paso\n\n'
         'El estudiante acordó obtener la exportación real de este chat al finalizar la preparación de entrega. '
         'Cuando exista, conservar aquí el archivo original exportado y añadir un enlace real desde el notebook. '
         'Actualizar el manifiesto, el ZIP, la copia de Drive y el repositorio después de incorporarlo.\n\n'
         'Este archivo no es una exportación ni acredita que ya exista. `registro_chat.md` es una síntesis '
         'y no sustituye la exportación íntegra. No se han generado respuestas individuales de comprensión.\n')
+    write(BASE / 'anexos' / 'README.md', anexo_readme)
     write(BASE / 'CONTENIDO_ENTREGA.md',
         '# Contenido de la carpeta organizada — Taller 5\n\n'
         '**Estado:** Fases 0–5 cerradas; paquete preparado con pendientes de entrega explícitos. '
-        'No contiene todavía las respuestas individuales ni la exportación final del chat.\n\n'
+        'Las respuestas individuales no están incorporadas. El estado del anexo del chat se describe en `anexos/README.md`.\n\n'
         '| Ubicación | Contenido y uso |\n|---|---|\n'
         '| `Taller_5.ipynb` | Informe y código reproducible con salidas, dos gráficos y tres capturas embebidas |\n'
         '| `bi.db` | Modelo estrella SQLite construido y verificado |\n'
@@ -168,7 +188,7 @@ def preparar_fuentes():
         '| `bitacora.md`, `registro_chat.md` | Supervisión completa y registro de acuerdos, modelo y tiempos |\n'
         '| `pendientes_entrega.md` | Acciones individuales y de publicación todavía no acreditadas |\n'
         '| `_revision/` | Fuentes auxiliares y resultados de revisión; no incluye bibliotecas o cachés |\n'
-        '| `anexos/README.md` | Reserva documentada de la exportación final del chat, aún pendiente |\n'
+        '| `anexos/` | Transcripción del chat en Markdown, datos estructurados JSON y explicación de procedencia y corte |\n'
         '| `MANIFIESTO_ENTREGA.json` | Tamaños y SHA-256 para contrastar la copia organizada |\n\n'
         'Se excluyen entornos virtuales, bibliotecas descargadas, cachés de Matplotlib, archivos temporales, '
         'historial `.git`, otras materias y copias recursivas de la entrega. Los gráficos y las capturas se '
@@ -176,8 +196,8 @@ def preparar_fuentes():
         'Para Drive, conservar la carpeta organizada y el enlace de lectura informado en el notebook; '
         'la validación y el alcance de acceso se registran según confirme el estudiante. Para GitHub, se conserva '
         'la estructura en `Taller-5/`. El ZIP facilita trasladar el proyecto; no reemplaza la revisión del '
-        'notebook o las condiciones de la actividad. La exportación del chat será el último paso y requerirá '
-        'actualizar los manifiestos y las copias.\n')
+        'notebook o las condiciones de la actividad. El anexo del chat y su corte están documentados en '
+        '`anexos/README.md`; cualquier actualización posterior requiere renovar el manifiesto y las copias.\n')
 
 
 def archivos_fuente():
@@ -202,14 +222,20 @@ def sincronizar():
             assert sha(destination) == sha(source)
         manifest = {
             'taller': 5, 'fecha_utc': datetime.now(timezone.utc).isoformat(),
-            'estado': 'Proyecto organizado; pendientes individuales, Drive, chat exportado y entrega según pendientes_entrega.md.',
-            'exportacion_chat_incluida': False,
+            'estado': 'Proyecto organizado; pendientes individuales, actualización de versión y entrega según pendientes_entrega.md.',
+            'exportacion_chat_incluida': (BASE / 'anexos/chat_taller5.md').is_file() and (BASE / 'anexos/chat_taller5.json').is_file(),
             'criterio': 'Todos los archivos de esta lista; el manifiesto no incluye su propia huella.',
             'archivos': [{'ruta': str(p.relative_to(BASE)).replace('\\', '/'), 'bytes': p.stat().st_size, 'sha256': sha(p)} for p in files],
         }
         notebook_metadata = json.loads((BASE / 'Taller_5.ipynb').read_text(encoding='utf-8'))['metadata']['taller5']
         if 'drive_compartido' in notebook_metadata:
             manifest['drive_compartido'] = notebook_metadata['drive_compartido']
+        if manifest['exportacion_chat_incluida']:
+            chat = json.loads((BASE / 'anexos/chat_taller5.json').read_text(encoding='utf-8'))
+            manifest['exportacion_chat'] = {'corte_utc': chat['fecha_corte_utc'],
+                                           'mensajes': chat['completitud']['mensajes'],
+                                           'turnos': chat['completitud']['turnos'],
+                                           'archivos': ['anexos/chat_taller5.md', 'anexos/chat_taller5.json']}
         write(target / 'MANIFIESTO_ENTREGA.json', json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
         actual = {str(p.relative_to(target)).replace('\\', '/') for p in target.rglob('*') if p.is_file()}
         assert actual == expected | {'MANIFIESTO_ENTREGA.json'}, (str(target), actual - expected)

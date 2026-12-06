@@ -6,7 +6,7 @@ El informe es `Taller_5.ipynb`. El estudiante comunicó autorización para entre
 
 ## Archivos
 
-- `Taller_5.ipynb`: resultados de Fases 0–3, materiales de Fase 4 y metacognición de Fase 5; 118 celdas totales, 45 de código, dos gráficos y tres capturas de aprobación embebidos. Las nuevas secciones de preparación son documentales.
+- `Taller_5.ipynb`: resultados de Fases 0–3, materiales de Fase 4 y metacognición de Fase 5; 119 celdas totales, 45 de código, dos gráficos y tres capturas de aprobación embebidos. Las nuevas secciones de preparación son documentales.
 - `bi.db`: base SQLite real, con las tres tablas del modelo estrella.
 - `U4_sales_forecasting_train.csv`: fuente original; no modificarla.
 - `Unidad_5.ipynb`: cuaderno de apoyo original, conservado; no es necesario ejecutarlo.
@@ -28,7 +28,7 @@ El informe es `Taller_5.ipynb`. El estudiante comunicó autorización para entre
 - `evidencias/`: tres capturas originales y su manifiesto; también están embebidas en el notebook.
 - `referencias/`: diapositivas de Módulo 5 suministradas para el taller.
 - `CONTENIDO_ENTREGA.md` y `MANIFIESTO_ENTREGA.json`: selección de archivos y huellas de la copia organizada.
-- `anexos/README.md`: espacio documentado para la exportación final del chat, todavía pendiente.
+- `anexos/`: exportación de mensajes del chat en Markdown y JSON, con procedencia, corte y alcance documentados.
 
 ## Opción 1: ejecución local — seleccionada
 
@@ -144,15 +144,15 @@ La preparación incorporó únicamente Markdown: las 45 celdas de código y sus 
 
 La sección 5 conserva la respuesta original del estudiante. La sección 5.1 contiene una redacción basada en esa experiencia, 5.2 contrasta las verificaciones personales con los registros y 5.3 presenta el inventario de entrega. El estudiante confirmó que la reflexión representa su experiencia y cerró la fase. Los ajustes concretos que no detalló no se atribuyen a su intervención.
 
-Pendientes principales: comprobación individual por el estudiante; exportación final del chat como anexo complementario; revisión de la versión final, confirmación de sustentación y entrega en Moodle. GitHub está publicado; la subida a Drive y el acceso organizacional fueron validados por el estudiante.
+Pendientes principales: comprobación individual por el estudiante; actualización de la versión final en Drive; revisión de la versión final, confirmación de sustentación y entrega en Moodle. GitHub está publicado; la subida a Drive y el acceso organizacional fueron validados por el estudiante.
 
 ## Bitácora resumida y evidencia de aprobación
 
 La bitácora resumida está consolidada dentro del notebook después de Fase 5 y antes de comprensión individual. Reúne solicitudes, resultados, verificaciones personales, fechas, nulos, conteos, semilla, métricas y ajustes con su autoría. La sección contigua contiene tres capturas reales aportadas por el estudiante: inicio del plan previo de Fase 2, parámetros y aprobación expresa (intercambios 8–9 del registro). Están embebidas como adjuntos Markdown; los originales se conservan en `evidencias/`, sin modificaciones, con un manifiesto de huellas.
 
-## Exportación del chat — último paso acordado
+## Exportación del chat — anexo incorporado
 
-Al finalizar la preparación se obtendrá la exportación real del chat y se añadirá como archivo complementario al proyecto, con una referencia desde el notebook. Sigue pendiente; no se ha generado ni se sustituye por `registro_chat.md`, que es una síntesis del seguimiento. Las capturas y la bitácora permanecen incorporadas como evidencias dentro del informe.
+Se exportaron 124 mensajes en 29 turnos desde la lectura del chat de la aplicación. La [transcripción Markdown](anexos/chat_taller5.md) y el [JSON estructurado](anexos/chat_taller5.json) están enlazados en el notebook. Corte: 06/12/2026 17:35:00, America/Bogota. La exportación incluye mensajes del estudiante y Codex; los mensajes posteriores al corte no se incluyen. `registro_chat.md` mantiene la síntesis y los tiempos medidos, sin sustituir esta transcripción. Las capturas y la bitácora se conservan.
 
 ## Repositorio y distribución del Taller 5
 
@@ -162,7 +162,7 @@ Este proyecto tiene sus propios requisitos en `Taller-5/requirements.txt`. Utili
 
 La copia para Drive se prepara como `entrega/Taller_5/`, acompañada de `Taller_5_proyecto.zip`. Es un paquete preparado, con pendientes individuales y de publicación documentados; no acredita que la entrega esté realizada. El ZIP no reemplaza el notebook que se subirá según la autorización recibida.
 
-En la copia distribuida no se incluyen bibliotecas instaladas, cachés, entornos virtuales ni otras carpetas de la materia. Se conserva el material fuente del Taller 5, las salidas y las evidencias. La exportación final del chat se agregará al final y luego se actualizarán las copias y sus manifiestos.
+En la copia distribuida no se incluyen bibliotecas instaladas, cachés, entornos virtuales ni otras carpetas de la materia. Se conserva el material fuente del Taller 5, las salidas y las evidencias. La exportación del chat ya está incorporada; las copias y sus manifiestos se actualizaron para incluirla.
 
 ## Comprobación de la carpeta organizada
 
@@ -174,4 +174,8 @@ El Taller 5 está publicado en `main`, con acceso público verificado sin autent
 
 ## Carpeta compartida en Drive
 
-[Abrir carpeta del proyecto](https://drive.google.com/drive/folders/1rslViVXFeobgo2o7LFGjIR3rsXADOlUe?usp=sharing). **Acceso:** personas de la organización propietaria. El estudiante confirmó que la validó internamente y pidió asumirla como funcional. Se conserva esa validación sin afirmar acceso público externo. La copia local y el ZIP incorporan el enlace; sus cambios posteriores no se suben automáticamente a Drive. Al cerrar los anexos finales se deberá actualizar allí la versión que corresponda.
+[Abrir carpeta del proyecto](https://drive.google.com/drive/folders/1rslViVXFeobgo2o7LFGjIR3rsXADOlUe?usp=sharing). **Acceso:** personas de la organización propietaria. El estudiante confirmó que la validó internamente y pidió asumirla como funcional. Se conserva esa validación sin afirmar acceso público externo. La copia local y el ZIP incorporan el enlace; sus cambios posteriores no se suben automáticamente a Drive. Se debe reemplazar en Drive el ZIP previo por el actualizado para incluir los anexos; si allí se mantiene una carpeta descomprimida, actualizar su contenido completo.
+
+## Qué reemplazar en Drive tras incorporar el anexo
+
+Si se subió `Taller_5_proyecto.zip`, reemplazar ese archivo por el ZIP actualizado de `entrega/`. Si hay una carpeta descomprimida, actualizarla con todo el contenido de `entrega/Taller_5/` para conservar enlaces y manifiesto. Los archivos de datos y gráficos no cambiaron. Si se publicó el notebook por separado, reemplazar también `Taller_5.ipynb`. La lista de cambios de esta revisión se conserva en `REEMPLAZOS_DRIVE.md`.

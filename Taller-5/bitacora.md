@@ -428,3 +428,11 @@ El estudiante informó la subida y aportó https://drive.google.com/drive/folder
 Después aclaró: «El acceso es para las personas de la organizacion, por lo que ya internamente lo valide, asumelo como funcional». Se adopta su validación interna y se registra el enlace como funcional para personas de la organización, distinguiéndolo de un enlace público externo. La subida y validación pertenecen al estudiante, no a una comprobación de contenido realizada por el asistente.
 
 Se incorporó el enlace al notebook y README del taller y del repositorio, se actualizaron pendientes y se regeneraron las copias locales y el ZIP. Los cambios no se suben automáticamente a Drive. La exportación del chat sigue reservada para el último paso. Código, salidas, datos y reflexión validados se conservaron.
+
+## Exportación de mensajes del chat e incorporación del anexo
+
+Se identificó este chat mediante las herramientas de Codex y se leyeron las cuatro páginas de turnos históricos, agotando los cursores y sin páginas de elementos pendientes. Se actualizó el turno en curso antes de fijar el corte en 2026-12-06 22:35:00 UTC. Se exportaron 124 mensajes originales (30 del estudiante, 94 de Codex) en 29 turnos, con sus estados y tiempos de aplicación. Ningún mensaje supera el límite de 20.000 caracteres de la lectura: máximo observado 8.783.
+
+La transcripción Markdown y el JSON conservan preguntas, aprobaciones, comentarios y respuestas; no se reconstruyeron a partir de la bitácora resumida. Se excluyeron herramientas, comandos y elementos de razonamiento, y se enlazaron las tres capturas originales. El último turno estaba en curso; las actualizaciones y la respuesta final posteriores al corte no están incluidas. La configuración del chat observada fue gpt-6.1-sol, esfuerzo high; no se atribuye a cada mensaje histórico porque la fuente no expone ese dato por turno.
+
+Se añadió el anexo al notebook y se actualizaron README, pendientes y carpeta organizada; se regeneran manifiestos y ZIP y se sincroniza el repositorio. La revisión no modifica datos, SQLite, gráficos, código, salidas o reflexión validada. Se documentan los archivos a reemplazar en Drive; no se actualiza Drive automáticamente.

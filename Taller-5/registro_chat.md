@@ -18,7 +18,7 @@
 
 En cada intercambio se indicarán solicitud, modelo, tiempo disponible, decisiones, preguntas al estudiante y estado. Este registro es una síntesis fiel del chat, no una transcripción literal completa ni un registro de razonamiento interno.
 
-**Identificación del modelo:** Codex, basado en GPT-6 según la identificación disponible en esta sesión. El identificador exacto de variante y el nivel de razonamiento no están expuestos; no se inferirán.
+**Identificación del modelo:** Codex, basado en GPT-6 según la identificación disponible en esta sesión. Al iniciar el registro no estaban expuestos el identificador de variante ni el nivel de razonamiento. Al exportar se consultó la configuración del chat: gpt-6.1-sol, esfuerzo high. La fuente no informa el modelo por mensaje histórico, por lo que esa configuración no se atribuye retroactivamente a todos los intercambios.
 
 **Medición del tiempo:** se anotará el tiempo transcurrido entre marcas verificables de inicio y cierre del trabajo del asistente. No representa tiempo exclusivo de cómputo ni incluye la espera posterior de aprobación. Cuando no exista medición, se indicará expresamente.
 
@@ -523,19 +523,39 @@ En cada intercambio se indicarán solicitud, modelo, tiempo disponible, decision
 - **Preguntas nuevas:** ninguna; se acepta la validación solicitada sin pedir permisos públicos externos adicionales.
 - **Estado:** enlace de Drive incorporado y considerado funcional para la organización; registro y documentación actualizados.
 
+## Intercambio 30 — Exportación de mensajes del chat y anexo final
+
+- **Fecha:** 6 de diciembre de 2026, America/Bogota.
+- **Solicitud literal del estudiante:** «Procedamos a exportar el chat y agregarlo como anexo al proyecto. Actualiza el registro, el notebook, el ZIP y el repositorio, e indícame qué archivos debo reemplazar en Drive».
+- **Modelo:** Codex. Configuración del chat observada mediante la herramienta de lectura: gpt-6.1-sol, esfuerzo high. La fuente no expone el modelo por mensaje histórico; no se atribuye esa configuración a todo el historial.
+- **Inicio de medición:** 2026-12-06 17:33:07, America/Bogota.
+- **Cierre de medición de exportación, incorporación y revisión local:** 2026-12-06 17:37:47, America/Bogota.
+- **Tiempo registrado:** 4 minutos y 40 segundos entre marcas verificables. Excluye esta actualización final del registro y la sincronización y verificación remota posteriores; no representa tiempo exclusivo de cómputo ni la duración de los turnos históricos.
+- **Obtención del chat:** consulta del chat «Explicar el Taller 5 paso a paso» mediante herramientas de Codex, cuatro páginas históricas de turnos con cursores agotados y actualización del turno en curso antes del corte. Ningún turno dejó páginas de elementos pendientes.
+- **Exportación realizada:** anexos/chat_taller5.md (transcripción legible) y anexos/chat_taller5.json (mensajes y metadatos estructurados). Contienen 124 mensajes, 30 del estudiante y 94 de Codex, en 29 turnos. Se enlazaron las tres capturas originales de planificación y aprobación.
+- **Corte y alcance:** 2026-12-06 17:35:00, America/Bogota, equivalente a 22:35:00 UTC. El turno de exportación estaba en curso: los mensajes posteriores al corte y la respuesta final de esta operación no están incluidos. Se exportan mensajes originales del estudiante y Codex; no herramientas, comandos o elementos de razonamiento. No se reconstruyó la conversación desde este registro resumido.
+- **Verificación de fidelidad:** los 124 cuerpos originales de mensajes aparecen en la transcripción; los 29 turnos conservan su orden y metadatos de estado y duración de aplicación. Máximo mensaje observado de 8.783 caracteres, inferior al límite de lectura de 20.000. Las tres imágenes enlazadas existen en evidencias/.
+- **Trabajo documental:** sección del anexo en el notebook con enlaces y alcance; README del taller y del repositorio, anexos/README.md, pendientes, bitácora e inventario actualizados. Se agregó REEMPLAZOS_DRIVE.md. Notebook: 119 celdas, 45 de código, dos gráficos y tres capturas.
+- **Copias y repositorio:** se actualizan la carpeta organizada entrega/Taller_5/, manifiestos y Taller_5_proyecto.zip, y se sincroniza el cambio en el repositorio autorizado. El manifiesto identifica que la exportación del chat está incluida y registra su corte.
+- **Instrucción para Drive:** si se subió el ZIP, reemplazar Taller_5_proyecto.zip por el actualizado; si hay un notebook independiente, reemplazar también Taller_5.ipynb. Si se subió una carpeta descomprimida, actualizar su contenido completo con entrega/Taller_5/; los archivos nuevos y modificados se detallan en REEMPLAZOS_DRIVE.md.
+- **Conservación:** código y salidas anteriores, CSV, cuaderno de apoyo, SQLite, gráficos, capturas y reflexión validados conservados. No se repite la simulación para añadir el anexo. Fases 0–5 cerradas.
+- **Drive:** acceso organizacional funcional según la validación del estudiante. Esta operación no actualiza automáticamente la versión ya subida a Drive ni cambia permisos.
+- **Preguntas nuevas:** ninguna; exportación y sincronización expresamente autorizadas.
+- **Estado:** anexo de mensajes exportado e incorporado; queda reemplazar la versión de Drive y completar los pendientes individuales, sustentación según su estado y entrega en Moodle.
+
 ## Estado del proyecto
 
 | Elemento | Estado |
 |---|---|
 | Comprensión de instrucciones y entregables | Explicada en el chat |
 | Cambio de informe PDF a notebook | Autorización comunicada por el estudiante |
-| Registro de conversación | Actualizado; exportación íntegra reservada como último paso |
+| Registro de conversación | Síntesis actualizada y exportación de mensajes en anexos/chat_taller5.md y .json, con corte documentado |
 | Plan de Fase 0 | Aprobado expresamente por el estudiante |
-| Notebook del informe | Fases 0–5 cerradas en el chat; pendientes de entrega separados; 118 celdas, 45 de código, dos gráficos y tres capturas embebidos |
+| Notebook del informe | Fases 0–5 cerradas en el chat; pendientes de entrega separados; 119 celdas, 45 de código, dos gráficos y tres capturas embebidos |
 | Acceso local | Ejecutado desde las dos ubicaciones locales admitidas |
 | Acceso Colab/Drive | Subida y acceso de Drive para la organización validados por el estudiante; enlace incorporado. Autenticación Colab no probada |
 | Repositorio GitHub | Taller-5 publicado en main, README actualizado, enlace en notebook y acceso público verificado |
-| Evidencias y reproducibilidad | Salidas, trayectorias, resúmenes, SQL y verificaciones disponibles; bitácora resumida y tres capturas reales incorporadas; exportación final del chat pendiente |
+| Evidencias y reproducibilidad | Salidas, trayectorias, resúmenes, SQL y verificaciones disponibles; bitácora resumida y tres capturas reales incorporadas; exportación del chat incorporada con corte documentado |
 | Tratamiento de nulos | Conservarlos; decisión ratificada al cerrar Fase 0 |
 | MarkDown1–5 | Mantener valores, signos, ceros y nulos tal como están |
 | CPI y Unemployment | Sin imputar; solo posibilidad de evaluar estimaciones futuras |

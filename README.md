@@ -9,7 +9,7 @@ con datos de transición energética.
 **Informe reproducible:** [Taller_5.ipynb](Taller-5/Taller_5.ipynb). El estudiante comunicó
 autorización para entregar este notebook en reemplazo del PDF del informe.
 Las Fases 0–5 de preparación están cerradas; las respuestas individuales,
-la exportación final del chat y la entrega mantienen su estado
+la actualización final en Drive y la entrega mantienen su estado
 en [pendientes_entrega.md](Taller-5/pendientes_entrega.md).
 
 El taller construye un modelo estrella real en SQLite: 182 fechas, 45 versiones
@@ -42,8 +42,8 @@ kernel. Mantener `MODO_CARGA = "local"`, el CSV junto al notebook y esta carpeta
 como directorio de trabajo; ejecutar las celdas en orden. El README describe
 también Colab/Drive, la reconstrucción protegida de SQLite y las comprobaciones.
 El repositorio es una copia del proyecto; no acredita por sí solo entrega en Moodle
-ni acceso a la carpeta de Drive. La exportación real del chat se añadirá al final
-como anexo complementario.
+ni acceso a la carpeta de Drive. El [anexo del chat](Taller-5/anexos/chat_taller5.md) ya está incorporado, con
+124 mensajes en 29 turnos y su corte documentado; hay también una copia JSON.
 
 ## Taller 6
 
